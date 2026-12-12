@@ -13,3 +13,16 @@ Work in a separate branch for changes; owner approves merges and release decisio
 - End substantive work with a concise handoff: changes, tests, known limitations, source references, pending decisions and locations of preserved artifacts. Keep ChatGPT, Codex and Claude aligned through the same repository documentation rather than relying on a chat session.
 
 Owner ROM preservation rule: never delete or deduplicate any of the owner's ROM files or ROM archives, including exact duplicates, all languages, editions, revisions, clean, modified and experimental ROMs. Do not include ROM collections in automated cleanup. Keep them private.
+
+## Standing BW2 release reminder (owner request, 12 December 2026)
+
+**Pending until PokeMMO officially releases Black 2 / White 2 (BW2) to the live client.** At the start of future development sessions, check whether this release has occurred using official PokeMMO announcements and changelogs. An announcement, teaser or test client is not sufficient. Once confirmed live, remind Haqzo to collect these inputs before compatibility work:
+
+- [ ] Fresh, version-matched PokeMMO client/reference-data and asset dumps from the released client.
+- [ ] Fresh untouched default PC theme and default Android theme, kept separate.
+- [ ] Clean legally obtained Pokémon Black and White ROMs; clean Black 2 and White 2 ROMs as applicable. Record language, revision and checksums locally.
+- [ ] Official release notes and a complete inventory of every repository owned by Haqzo: https://github.com/haqzo?tab=repositories (include new repositories and document why any are unaffected).
+
+Keep raw ROMs, dumps and private assets outside GitHub; never delete existing ROM archives. Better Default and Better Items implementation waits until the live release. Do not treat this reminder as approval to implement, merge, deploy, publish or bump versions. Once updates are approved and verified, synchronize GitHub, PokeMMO forums and PokeMMO Manager where applicable.
+
+**This repository:** Wait until live release before changing the theme. Diff untouched PC and Android defaults separately against Better Default; preserve presets, customization and mobile behavior; test both platforms.
