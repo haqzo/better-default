@@ -1,70 +1,34 @@
-# Better Default 1.8.0 — new icons, cursors and settings
+# Better Default 1.9.0 — Revision 12 compatibility
 
-**New icons, Gift Shop labels, Better Default cursors and two new settings, plus a Mobile Beta update: one file for Android and iPhone / iPad.**
-
-![PC – trainer card with the header band and the Type Chart](https://raw.githubusercontent.com/haqzo/better-default/main/screenshots/1.8.0/pc-1-trainer-card-header-typechart.png)
+Updated for the December 16, 2026 PokeMMO interface rework, keeping the familiar Better Default design.
 
 ## Downloads
 
-| File | For |
+| File | Platform |
 |---|---|
-| `Better-Default-1.8.0.mod` | **PC** |
-| `Better-Default-1.8.0-Mobile-Beta.zip` | **Phones and tablets, Android and iPhone / iPad — BETA**. The `.zip` is the mod itself: import it as it is, don't unzip it. |
-
-Enable only **one** Better Default mod at a time.
+| `Better-Default-1.9.0.mod` | Desktop (PC) |
+| `Better-Default-1.9.0-Mobile-Beta.zip` | Android and iPhone / iPad (Mobile Beta) |
 
 ## What's new
 
-### PC and phones
-- **Status icons** (frozen, paralysis, burn, poison, sleep, badly poisoned) are small tags in the 1.7.0 type-tag style: colour tile, soft gradient, dark edge, white symbol.
-- **Gender, season and time-of-day icons** are cleaner, with soft shading. Same shapes and sizes as the game's.
-- **Gift Shop:** NEW / LIMITED / ON SALE / SEASONAL are type-tag style labels instead of the hanging ribbons, in all 8 Gift Shop languages.
-- **New setting – Trainer card header:** *Header band* (the top of the card in the Trainer card date band colour) or *Plain card*.
-- **New setting – Stat bars** (Pokédex › Base Stats): *Stat colours*, *Soft colours* or *Accent bars* (Total stays white).
-- **Better Default preset:** No backdrop and "Underline, faint buttons" bag pockets are the new defaults (PC also Bag height 658 and Pokédex height 530). Already installed? Pick **Better Default** and press **Apply Theme Preset**.
+- Revision 12 compatibility, retaining the original Better Default artwork, customization and 13 presets.
+- Updated shared HUD colors and chat preview styling. Native December interface definitions retained, including the Encounter Tracker pinning and Donator countdown surfaces.
+- New color options: HUD friend names, team names and whisper text, premium highlight, and battle stat increase/decrease backgrounds.
+- New Location HUD and Chat preview opacity choices.
+- Four game-derived presets (Standard, Colour-blind safe, High contrast, and High contrast + colour-blind safe), alongside the 13 Better Default presets. The game accessibility changes are primarily HUD-focused; no full accessibility certification is claimed.
+- Restored desktop Bag header and pocket layout, PC preview spacing, Trainer Card date-band accent, Type Chart anchor, Pokémon Summary spacing and fading location HUD backdrop.
+- Mobile A/B and D-pad textures styled at 1x, 2x and 3x, retaining the official control regions and alpha silhouettes.
+- **83 desktop settings (67 colours + 16 other settings)** and **78 mobile settings (63 colours + 15 other settings)**.
 
-![Status icons in battle: sleep and badly poisoned](https://raw.githubusercontent.com/haqzo/better-default/main/screenshots/1.8.0/pc-4-status-icons-battle.png)
+## Compatibility and testing
 
-![Pokédex Base Stats with Soft colours](https://raw.githubusercontent.com/haqzo/better-default/main/screenshots/1.8.0/pc-2-base-stats-soft.png)
-
-### PC
-- **Better Default cursors** (arrow, hand, text, help, resize), inspired by Bibata Modern Ice: rounded, white with a blue border and a soft shadow.
-- **Type chart:** new choice **Always show** — the chart stays open under your trainer card.
-- **75 options:** 61 colours + 14 settings.
-
-![Better Default cursors](https://raw.githubusercontent.com/haqzo/better-default/main/screenshots/1.8.0/pc-6-cursors.png)
-
-### Mobile Beta
-- **One file for Android and iPhone / iPad:** `Better-Default-1.8.0-Mobile-Beta.zip` (an iPhone couldn't import the 1.7.5 `.mod`).
-- Only the phone theme is inside, so phones no longer show *"Could not load theme Better Default because it is not a mobile theme"*.
-- **Battle backdrop** is now a phone setting too (*No backdrop* removes the dark panel behind the battle messages).
-- Trainer card header, Stat bars, the new icons and the Gift Shop labels work on phones as well.
-- **70 options:** 57 colours + 13 settings.
-
-![Phone – Theme Settings](https://raw.githubusercontent.com/haqzo/better-default/main/screenshots/1.8.0/mobile-3-theme-settings.jpg)
-
-### Known beta limits (phones)
-- Tested on Android. iPhone / iPad: not confirmed yet — feedback welcome.
-- The movement pad, the battle item bar and some popups are placed by the game; a theme can't move them.
-- Type and move tags can only be smoothed, not made sharper: the game draws them at their own pixel size on phones.
-- In the left battle column the type tag sits close to the button edge.
+The desktop development build (dev07) was successfully loaded and manually reviewed on Linux by the owner. The final package changes only release metadata and this README. Mobile Beta passed static package, XML, preset, atlas and ordered-reference audits; the Revision 12 mobile build has not yet been run on Android or iOS. Windows-specific runtime and all individual preset combinations have not been independently tested. Separate desktop/mobile packages are retained; stacked-theme migration is deferred until the official authoring guide is available.
 
 ## Install / update
 
-**PC**
-1. Close PokeMMO. Delete older Better Default `.mod` files from `<PokeMMO>/data/mods/`.
-2. Copy `Better-Default-1.8.0.mod` into `<PokeMMO>/data/mods/` (don't unzip it).
-3. Start PokeMMO → **Mod Management** → enable **Better Default**.
-4. **Settings → Interface → Theme:** pick **Better Default**, then **Apply Theme Preset** once.
+Disable/remove earlier Better Default copies before importing. Import the file as-is through Mod Management; do not extract it. Select **Better Default** on PC or **Better Default (Mobile Beta)** on mobile in Settings → Interface → Theme. Apply your preferred preset once to initialize new settings; this resets customized preset values. Restart if prompted. If the mobile theme fails, disable it and use the official default while reporting the issue.
 
-**Phone / tablet (beta)**
-1. Save `Better-Default-1.8.0-Mobile-Beta.zip` on your phone. Don't unzip it (on iPhone, don't tap it in Files).
-2. PokeMMO → **Mod Management → Import Mod** → pick the `.zip`. Remove or disable other Better Default mods.
-3. Enable **Better Default**.
-4. **Settings → Interface → Theme:** pick **Better Default (Mobile Beta)** and restart.
-5. Press **Apply Theme Preset** once.
+Credits: Better Water Levels (Fancy) by Pancho412, recoloured to match Better Default. Existing artwork credits remain unchanged.
 
-## Credits
-Better Water Levels (Fancy) by **Pancho412** — built in and recoloured to match Better Default ([original](https://forums.pokemmo.com/index.php?/topic/187702/)).
-
-Full changelog: [CHANGELOG.md](https://github.com/haqzo/better-default/blob/main/CHANGELOG.md)
+Official game changelog: https://forums.pokemmo.com/index.php?/topic/202235-changelog-december-16th-2026/
+Full Better Default changelog: https://github.com/haqzo/better-default/blob/main/CHANGELOG.md

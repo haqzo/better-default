@@ -1,8 +1,8 @@
-# Better Default 1.8.0
+# Better Default 1.9.0 — Revision 12
 
-PokeMMO's default theme, cleaned up and restyled to match the newer HUD while keeping the familiar layout. Better Default includes **13 presets**, an integrated **Type Chart**, and **75 customization options** — 61 colour options and 14 additional settings — all in one theme. There is also a **Mobile Beta** for phones and tablets (Android and iPhone / iPad).
+PokeMMO's default theme, cleaned up and restyled to match the newer HUD while keeping the familiar layout. Better Default includes **13 presets**, an integrated **Type Chart**, and **83 desktop customization options** — 67 colour options and 16 additional settings — all in one theme. There is also a **Mobile Beta** for phones and tablets (Android and iPhone / iPad).
 
-**New in 1.8.0:** status icons as tags, cleaner gender / season / time icons, new Gift Shop labels, Better Default cursors, two new settings (Trainer card header, Stat bars), "Always show" for the Type Chart, and one Mobile Beta file for Android and iPhone. See [What's new in 1.8.0](#whats-new-in-180).
+**New in 1.9.0:** Revision 12 compatibility for the December 16 PokeMMO interface rework, updated HUD styling, new colour and opacity options, restored Bag/PC/Trainer Card layouts, and recoloured mobile controls. The 13 Better Default presets remain, plus four game-derived presets. See [What's new in 1.9.0](#whats-new-in-190). Desktop dev07 was owner-tested on Linux; the updated Mobile Beta has passed static checks but has not yet been tested on a device.
 
 ![Better Default – trainer card with the header band and the Type Chart](screenshots/1.8.0/pc-1-trainer-card-header-typechart.png)
 
@@ -12,8 +12,8 @@ Get the latest `.mod` files from the [GitHub Releases page](https://github.com/h
 
 | File | For |
 |---|---|
-| `Better-Default-1.8.0.mod` | **PC** |
-| `Better-Default-1.8.0-Mobile-Beta.zip` | **Phones and tablets, Android and iPhone / iPad — BETA**. The `.zip` is the mod itself: import it as it is, don't unzip it. |
+| `Better-Default-1.9.0.mod` | **PC** |
+| `Better-Default-1.9.0-Mobile-Beta.zip` | **Phones and tablets, Android and iPhone / iPad — BETA**. The `.zip` is the mod itself: import it as it is, don't unzip it. |
 
 Enable only **one** Better Default mod at a time.
 
@@ -43,14 +43,16 @@ There is just **one theme: Better Default**. Its appearance is controlled throug
 
 ### Customization
 
-Better Default has **75 options in total**:
+Better Default has **83 options in total**:
 
-- **61 colour options** for the theme's interface colours.
-- **14 additional settings** for elements such as the battle backdrop, login screen, Type Chart, Bag pocket style, window borders, trainer card header, stat bars, encounter counter, Bag and Pokédex heights, selection ring, selected highlight, and window/panel edges.
+- **67 colour options** for the theme's interface colours.
+- **16 additional settings** for elements such as the battle backdrop, login screen, Type Chart, Bag pocket style, window borders, trainer card header, stat bars, encounter counter, Bag and Pokédex heights, selection ring, selected highlight, and window/panel edges.
 
-All **13 presets** set the theme options, so you can start with a preset and customize from there.
+The **13 Better Default presets** and four game-derived presets set the theme options, so you can start with a preset and customize from there.
 
 ### Presets
+
+The four additional game-derived presets are Standard, Colour-blind safe, High contrast, and High contrast + colour-blind safe.
 
 - Better Default
 - PokeMMO Gold
@@ -70,15 +72,15 @@ Existing presets have also been refined. PokeMMO Gold now uses the game's own go
 
 ## Mobile Beta
 
-Better Default has a version for **phones and tablets**. It is still a **beta**, so it comes as its own file: `Better-Default-1.8.0-Mobile-Beta.zip` (one file for Android and iPhone / iPad).
+Better Default has a version for **phones and tablets**. It is still a **beta**, so it comes as its own file: `Better-Default-1.9.0-Mobile-Beta.zip` (one file for Android and iPhone / iPad).
 
-It uses the game's own phone layout (big touch buttons, full-screen windows), drawn in the Better Default style with the same colours and the same 13 presets as on PC.
+It uses the game's own phone layout (big touch buttons, full-screen windows), drawn in the Better Default style with the same colours and the same 13 Better Default presets and four game-derived presets as on PC.
 
 ![Mobile Beta – battle move buttons and effectiveness labels](screenshots/1.7.5-mobile/10-battle-moves.jpg)
 
 ### Install (phone / tablet)
 
-1. Download `Better-Default-1.8.0-Mobile-Beta.zip` to your phone. **Do not unzip it** (on iPhone, don't tap it in the Files app — Files would unpack it). It's about 4 MB; a much smaller file means the download went wrong.
+1. Download `Better-Default-1.9.0-Mobile-Beta.zip` to your phone. **Do not unzip it** (on iPhone, don't tap it in the Files app — Files would unpack it). It's about 10 MB; a much smaller file means the download went wrong.
 2. In PokeMMO open **Mod Management → Import Mod** and pick the `.zip`. Remove or disable other Better Default mods.
 3. Enable **Better Default**.
 4. Go to **Settings → Interface → Theme**, select **Better Default (Mobile Beta)** and restart.
@@ -96,7 +98,7 @@ It uses the game's own phone layout (big touch buttons, full-screen windows), dr
 
 ### Mobile settings
 
-**70 options: 57 colours + 13 settings**, and all 13 presets. Only settings that change something on a phone are listed; the PC-only ones (Bag height, Pokédex height, Encounter counter style and its colours, Type chart, Summary item bar) are left out. Battle backdrop, Trainer card header and Stat bars work on phones too. Window border and Window border width are called *(popups)* on phones, because they only show on popups and NPC dialogue there.
+**78 options: 63 colours + 15 settings**, and all 13 Better Default presets plus four game-derived presets. The following describes the mobile options inherited from 1.8.0; the PC-only ones (Bag height, Pokédex height, Encounter counter style and its colours, Type chart, Summary item bar) are left out. Battle backdrop, Trainer card header and Stat bars work on phones too. Window border and Window border width are called *(popups)* on phones, because they only show on popups and NPC dialogue there.
 
 Phone-only settings:
 
@@ -106,8 +108,8 @@ Phone-only settings:
 
 ### Known beta limits
 
-- Tested on Android. iPhone / iPad: one file for both since 1.8.0, but not confirmed on an iPhone yet — feedback welcome.
-- The movement pad, the battle item bar and some popups are placed by the game; a theme can't move them.
+- Revision 12 Mobile Beta: static audits passed; Android and iPhone / iPad runtime testing is still outstanding. Earlier versions were tested on Android. Feedback welcome.
+- The A/B and D-pad graphics have been recoloured; the actual position and input behavior remain controlled by the game.
 - Type and move tags can only be smoothed, not made sharper: the game draws them at their own pixel size on phones.
 
 Feedback and phone screenshots are very welcome.
@@ -118,6 +120,18 @@ Feedback and phone screenshots are very welcome.
 
 - [Better Items on GitHub](https://github.com/haqzo/better-items-)
 - [Better Items forum thread](https://forums.pokemmo.com/index.php?/topic/201627/)
+
+## What's new in 1.9.0
+
+- Revision 12 compatibility with the December 16 interface rework.
+- Six new colour options: friend, team and whisper text, premium highlight, and battle stat increase/decrease backgrounds.
+- Location HUD and chat preview opacity settings.
+- Updated shared HUD colors, native encounter pinning and Donator countdown surfaces.
+- Restored desktop Bag header, PC preview spacing, Trainer Card accent, Type Chart anchor, Pokémon Summary spacing and fading HUD backdrop.
+- Recoloured mobile A/B buttons and D-pad at all three resolutions.
+- Existing screenshots below and above this section are earlier-version design references, not fresh 1.9.0 captures.
+
+**Testing:** Desktop dev07 successfully tested by the owner on Linux. Mobile Beta passed static package and reference audits, but Android/iOS runtime is not yet verified for Revision 12. Windows-specific runtime and all individual settings have not been independently tested. Separate packages retained; no stacked-theme migration yet.
 
 ## What's new in 1.8.0
 

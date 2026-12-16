@@ -1,5 +1,15 @@
 # Better Default changelog
 
+## 1.9.0 — Revision 12 compatibility (December 16, 2026)
+
+- Updated for the December 16 interface rework; original Better Default settings, artwork and 13 presets retained in the package.
+- Added six colour options (friend/team/whisper, premium highlight, battle stat boost/drop) and two opacity settings (location HUD and chat previews).
+- Added four game-derived presets alongside the original 13; the game accessibility presets are primarily HUD-focused.
+- Restored desktop Bag header, PC preview spacing, Trainer Card accent and Type Chart anchor, Summary spacing and fading location HUD background.
+- Added recoloured mobile A/B and D-pad artwork at 1x, 2x and 3x using the original control geometry.
+- 83 desktop options (67 colours + 16 other settings); 78 mobile options (63 colours + 15 other settings).
+- Desktop dev07 owner-tested on Linux. Mobile Beta statically audited, not yet tested on a device for Revision 12. Separate packages retained; no stacked-theme migration in this release.
+
 ## 1.8.0 — new icons, Gift Shop labels, cursors, new settings (+ Mobile Beta update)
 
 ### PC and phones
