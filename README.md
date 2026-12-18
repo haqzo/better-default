@@ -1,6 +1,16 @@
-# Better Default 1.9.0 — Revision 12
+<h1 align="center">
+  <img src="docs/branding/readme-header.png" alt="Better Default" width="610">
+</h1>
 
 PokeMMO's default theme, cleaned up and restyled to match the newer HUD while keeping the familiar layout. Better Default includes **13 presets**, an integrated **Type Chart**, and **83 desktop customization options** — 67 colour options and 16 additional settings — all in one theme. There is also a **Mobile Beta** for phones and tablets (Android and iPhone / iPad).
+
+**PC · Mobile Beta (Android / iOS)**
+
+[![Latest release](https://img.shields.io/github/v/release/haqzo/better-default?style=flat-square)](https://github.com/haqzo/better-default/releases) [![Release downloads](https://img.shields.io/github/downloads/haqzo/better-default/total?style=flat-square)](https://github.com/haqzo/better-default/releases) [![Stars](https://img.shields.io/github/stars/haqzo/better-default?style=flat-square)](https://github.com/haqzo/better-default/stargazers)
+
+[Downloads](https://github.com/haqzo/better-default/releases/latest) · [Installation (PC)](#install--update-pc) · [Mobile Beta](#mobile-beta) · [Theme settings](#theme-settings) · [What's new](#whats-new-in-190) · [Changelog](CHANGELOG.md)
+
+## Latest stable release — Better Default 1.9.0 (Revision 12)
 
 **New in 1.9.0:** Revision 12 compatibility for the December 16 PokeMMO interface rework, updated HUD styling, new colour and opacity options, restored Bag/PC/Trainer Card layouts, and recoloured mobile controls. The 13 Better Default presets remain, plus four game-derived presets. See [What's new in 1.9.0](#whats-new-in-190). Desktop dev07 was owner-tested on Linux; the updated Mobile Beta has passed static checks but has not yet been tested on a device.
 
