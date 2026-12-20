@@ -1,0 +1,138 @@
+control,key,default,direct references,source files,named downstream consumers
+"APPEARANCE
+Window opacity",bd191-window-opacity,Windows 100%,55,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml, themes/better-default/bd-legacy-typechart.xml, themes/better-default/bd191-corrective.xml, themes/better-default/hud/parts/confirm.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/encounter.xml, themes/better-default/hud/parts/esc.xml, themes/better-default/hud/parts/party.xml, themes/better-default/hud/parts/player-menu.xml, themes/better-default/main-widgets.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/components-data.xml, themes/better-default/ui/components-popups.xml",546
+Button opacity,bd191-button-opacity,Buttons 100%,9,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-wildcards.xml, themes/better-default/main-widgets.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/advanced-search.xml",501
+Accent colour,main-color,#7aa2f7,277,"themes/better-default/bd-legacy-bd-176.xml, themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml, themes/better-default/bd-legacy-typechart.xml, themes/better-default/bd191-corrective.xml, themes/better-default/gfx_ui.xml, themes/better-default/hud/parts/buff-bar.xml, themes/better-default/hud/parts/chat-bubble.xml, themes/better-default/hud/parts/confirm.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/esc.xml, themes/better-default/hud/parts/goal-card.xml, themes/better-default/hud/parts/group.xml, themes/better-default/hud/parts/hotbar.xml, themes/better-default/hud/parts/info.xml, themes/better-default/hud/parts/nameplate.xml, themes/better-default/hud/parts/party-bar.xml, themes/better-default/hud/parts/party.xml, themes/better-default/main-widgets.xml, themes/better-default/ui-fonts.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/advanced-search.xml, themes/better-default/ui/components-data.xml, themes/better-default/ui/components-popups.xml, themes/better-default/ui/settings.xml",1227
+Window colour,mn-window,#171a26,17,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/group.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",390
+Panel colour,mn-sumbox,#1f2334,16,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml, themes/better-default/hud/parts/confirm.xml, themes/better-default/hud/parts/hotbar.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/monster-dex.xml",75
+Primary button colour,bd19-primary-button,#3c4a6c,2,themes/better-default/bd-legacy-wildcards.xml,180
+Secondary button colour,mn-button,#282c3d,23,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/confirm.xml, themes/better-default/hud/parts/esc.xml, themes/better-default/hud/parts/goal-card.xml, themes/better-default/main-widgets.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/advanced-search.xml, themes/better-default/ui/components-popups.xml, themes/better-default/ui/settings.xml",535
+Window border,bd-opt-wbs,No window border,19,themes/better-default/bd-legacy-gfx.xml,471
+"TEXT & CONTROLS
+Primary text colour",mn-text,#f3f1ea,83,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/fonts.xml, themes/better-default/ui-fonts.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/components-popups.xml",1807
+Secondary text colour,mn-muted,#9a9eb2,105,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/fonts.xml, themes/better-default/hud/parts/buff-bar.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/encounter.xml, themes/better-default/hud/parts/esc.xml, themes/better-default/hud/parts/group.xml, themes/better-default/hud/parts/hotbar.xml, themes/better-default/hud/parts/info.xml, themes/better-default/hud/parts/nameplate.xml, themes/better-default/hud/parts/party-bar.xml, themes/better-default/hud/parts/party.xml, themes/better-default/hud/parts/shared.xml, themes/better-default/ui-fonts.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/components-base.xml, themes/better-default/ui/components-popups.xml",558
+Window title colour,mn-title,#ffffff,14,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/fonts.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui-fonts.xml",679
+Selected tab style,bd-opt-pockets,Soft accent fill,19,"themes/better-default/main-widgets.xml, themes/better-default/ui/broker.xml, themes/better-default/ui/guild.xml, themes/better-default/ui/inventory.xml, themes/better-default/ui/matchmaking.xml, themes/better-default/ui/monster-dex.xml, themes/better-default/ui/shop.xml, themes/better-default/ui/social.xml",24
+"MENUS & HUD
+Main menu colour",mn-esc-panel,#171a26,1,themes/better-default/hud/parts/esc.xml,12
+HUD background colour,mn-hud-panel,#131621,35,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-r12-hud.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/components-data.xml",94
+HUD text colour,mn-hud-text,#ffffff,114,"themes/better-default/hud/parts/buff-bar.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/encounter.xml, themes/better-default/hud/parts/esc.xml, themes/better-default/hud/parts/goal-card.xml, themes/better-default/hud/parts/hotbar.xml, themes/better-default/hud/parts/party-bar.xml, themes/better-default/hud/parts/party.xml, themes/better-default/hud/parts/shared.xml, themes/better-default/ui-fonts.xml",528
+Boost & timer style,bd6-buff-style,bd6.buff.follow,1,themes/better-default/hud/parts/buff-bar.xml,0
+Boost & timer colour,bd6-buff-color,#131621,1,themes/better-default/hud/parts/buff-bar.xml,6
+Chat background colour,mn-chat,#131621,3,"themes/better-default/hud/parts/chat-bubble.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",1
+"POKÉMON & BATTLE
+HP bar colours",bd9m-hp-colours,BD9m HP Default,27,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/party-bar.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",52
+EXP bar colours,bd9m-exp-colours,BD9m EXP Default,5,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",12
+Battle backdrop,bd-opt-backdrop,No backdrop,2,themes/better-default/ui/battle.xml,2
+Pokédex stat colours,bd-opt-statbars,Stat colours,6,themes/better-default/bd-legacy-bd-176.xml,12
+Move card pattern,bd29-move-texture,Move texture - Dots,1,themes/better-default/ui/monster-frame.xml,0
+Pokémon summary colour,mn-sumwin,#171a26,4,themes/better-default/bd-legacy-gfx.xml,35
+"TRAINER & ENCOUNTER TRACKER
+Trainer Card style",bd191-card-style,Trainer - Rounded gallery,1,themes/better-default/main-widgets.xml,152
+Trainer Card colour,mn-card,#171a26,9,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-typechart.xml",84
+Type chart display,bd-opt-typechart,Show when hovering your name,1,themes/better-default/main-widgets.xml,1
+Encounter tracker style,bd-opt-enc,Plain panel,1,themes/better-default/hud/parts/encounter.xml,0
+Tracker background colour,mn-enc,#131621,2,"themes/better-default/bd-legacy-bd-encounter-source.xml, themes/better-default/hud/parts/encounter.xml",9
+Tracker number colour,mn-enc-count,#ffffff,1,themes/better-default/ui-fonts.xml,504
+"LOGIN
+Login background colour",mn-login,#151826,1,themes/better-default/bd-legacy-gfx.xml,36
+"===== ADVANCED SETTINGS =====
+WINDOWS
+Settings background",bd8-settings,Settings - Aurora,1,themes/better-default/ui/settings.xml,0
+Pokédex background,bd8-dex,Pokedex - Aurora,1,themes/better-default/ui/monster-dex.xml,0
+GTL background,bd8-gtl,GTL - Aurora,1,themes/better-default/ui/broker.xml,0
+PC storage background,bd8-pc,PC storage - Aurora,1,themes/better-default/ui/pc.xml,0
+"Friends, Team and Mail background",bd8-social,Community - Aurora,3,"themes/better-default/ui/guild.xml, themes/better-default/ui/social.xml",0
+Gift Shop background,bd8-shop,Gift Shop - Aurora,1,themes/better-default/ui/shop.xml,0
+PvP background,bd8-pvp,PvP - Aurora,3,themes/better-default/ui/matchmaking.xml,0
+Bag background colour,mn-bagwin,#171a26,2,themes/better-default/bd-legacy-gfx_ui.xml,24
+Window border colour,mn-winborder,#7aa2f7,19,themes/better-default/bd-legacy-gfx.xml,519
+Settings custom colour,bd8-settings-color,#171a26,1,themes/better-default/bd191-corrective.xml,5
+Pokédex custom colour,bd8-dex-color,#171a26,1,themes/better-default/bd191-corrective.xml,5
+GTL custom colour,bd8-gtl-color,#171a26,1,themes/better-default/bd191-corrective.xml,5
+PC storage custom colour,bd8-pc-color,#171a26,1,themes/better-default/bd191-corrective.xml,5
+"Friends, Team and Mail custom colour",bd8-social-color,#171a26,1,themes/better-default/bd191-corrective.xml,6
+Gift Shop custom colour,bd8-shop-color,#171a26,1,themes/better-default/bd191-corrective.xml,5
+PvP custom colour,bd8-pvp-color,#171a26,1,themes/better-default/bd191-corrective.xml,5
+"MENUS & DIALOGS
+Context menu and popup background colour",mn-popup,#1a1d2a,22,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/party.xml, themes/better-default/main-widgets.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/components-popups.xml",289
+"BUTTONS & CONTROLS
+Dropdown button border style",bd32-dropdown-shell,Dropdown - Borderless,1,themes/better-default/init.xml,10
+Dropdown list border style,bd32-dropdown-popup,Dropdown popup - Borderless,1,themes/better-default/init.xml,0
+Control border strength,bd-opt-edge,Edges normal,5,themes/better-default/bd-legacy-gfx.xml,1527
+Keyboard focus ring strength,bd-opt-ring,Ring normal,1,themes/better-default/bd-legacy-gfx.xml,15
+Selected control highlight strength,bd-opt-sel,Highlight normal,1,themes/better-default/bd-legacy-gfx.xml,764
+Control border colour,mn-border,#ffffff,68,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml, themes/better-default/bd-legacy-typechart.xml, themes/better-default/bd191-corrective.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/encounter.xml, themes/better-default/hud/parts/party.xml, themes/better-default/main-widgets.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/components-data.xml, themes/better-default/ui/components-popups.xml, themes/better-default/ui/monster-frame.xml",1821
+Keyboard focus ring colour,sub-color,#7aa2f7,12,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/gfx.xml, themes/better-default/gfx_ui.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",653
+Selected tab background colour,mn-tabpill,#282c3d,1,themes/better-default/bd-legacy-gfx_ui.xml,31
+Bag pocket and segmented tab base colour,mn-tabbar,#0b0c13,2,themes/better-default/bd-legacy-gfx_ui.xml,10
+Text and search field background colour,mn-input,#0b0c13,22,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/confirm.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/esc.xml, themes/better-default/hud/parts/hotbar.xml, themes/better-default/hud/parts/party-bar.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",718
+Scrollbar colour,mn-scroll,#5c6073,14,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",20
+Close button colour,mn-close,#f25c54,2,themes/better-default/bd-legacy-gfx.xml,8
+"TEXT & TOOLTIPS
+Tooltip border visibility",bd32-tooltip-edge,Tooltip border on,6,themes/better-default/ui/components-popups.xml,6
+HUD tooltip style (including boost details),bd29-tooltip-texture,Tooltip - Classic,6,"themes/better-default/hud/parts/buff-bar.xml, themes/better-default/hud/parts/dock.xml, themes/better-default/hud/parts/hotbar.xml, themes/better-default/hud/parts/info.xml, themes/better-default/hud/parts/party-bar.xml",2
+Link text colour,mn-link,#9bb9f9,1,themes/better-default/fonts.xml,1
+Text on solid accent fills,bd9l-accent-ink,#131621,8,themes/better-default/ui-fonts.xml,7
+HUD tooltip background colour,bd29-tooltip-fill,#1a1d2a,1,themes/better-default/ui/components-popups.xml,6
+Tooltip outline colour,bd29-tooltip-border,#7aa2f7,1,themes/better-default/ui/components-popups.xml,5
+General tooltip and chat bubble background colour,mn-bubble,#1d212f,4,themes/better-default/bd-legacy-gfx.xml,517
+Tooltip and chat bubble text colour,mn-bubble-text,#f3f1ea,4,themes/better-default/fonts.xml,508
+"OVERWORLD & HUD
+Party slot hover highlight style",bd32-party-hover,Party Slot - Ring,1,themes/better-default/hud/parts/party-bar.xml,0
+Active hotbar item highlight style,bd32-hotbar-active,Hotbar active - Ring,1,themes/better-default/hud/parts/hotbar.xml,0
+Hotbar item hover highlight style,bd32-hotbar-hover,Hotbar Slot - Ring,1,themes/better-default/hud/parts/hotbar.xml,0
+Party slot background colour,mn-party-slot,#1f2334,1,themes/better-default/hud/parts/party-bar.xml,4
+Item hotbar slot background colour,mn-hotbar-slot,#1f2334,1,themes/better-default/hud/parts/hotbar.xml,5
+Party pop-out background colour,mn-party-card,#1f2334,3,themes/better-default/hud/parts/party.xml,20
+HUD tile background colour,mn-hud-surface,#1f2334,9,"themes/better-default/bd-legacy-gfx_ui.xml, themes/better-default/hud/parts/esc.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml, themes/better-default/ui/components-data.xml",18
+Location and world outline text colour,bd9l-world-ink,#FFFFFF,9,themes/better-default/ui-fonts.xml,513
+Incubator tile background colour,mn-incubator-tile,#0b0c13,1,themes/better-default/hud/parts/dock.xml,1
+Overworld friend name colour,hud.color.friend,#58FF64,3,themes/better-default/ui-fonts.xml,1
+Overworld team name colour,hud.color.guild,#00FFFF,3,themes/better-default/ui-fonts.xml,1
+"BOOSTS & TIMERS
+Timer panel opacity",bd6-buff-opacity,BD19 Header 100,3,themes/better-default/hud/parts/buff-bar.xml,0
+Boost count and time text,bd6-buff-text,#ffffff,4,"themes/better-default/hud/parts/buff-bar.xml, themes/better-default/ui-fonts.xml",3
+Expiring timer and clock colour,bd6-buff-warning,#ffb454,4,"themes/better-default/hud/parts/buff-bar.xml, themes/better-default/ui-fonts.xml",3
+"CHAT & DIALOGUE
+Overworld chat bubble opacity",bd-opt-bubble-opacity,Near opaque (95%),1,themes/better-default/hud/parts/chat-bubble.xml,2
+NPC dialogue background colour,bd30-npc-fill,#1d212f,1,themes/better-default/bd-legacy-gfx.xml,8
+NPC dialogue text colour,bd30-npc-text,#f3f1ea,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/fonts.xml",3
+"POKÉMON SUMMARY
+Pokédex caught indicator colour",mn-dex-caught,#79A8FF,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml",8
+Pokédex original trainer indicator colour,mn-dex-ot,#5ccb6b,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml",8
+Pokédex Alpha indicator colour,mn-dex-alpha,#e8584e,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml",8
+Pokédex shiny indicator colour,mn-dex-shiny,#f2c14e,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml",8
+Pokédex costume indicator colour,mn-dex-costume,#ff9e64,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-gfx_ui.xml",8
+Summary name and header background colour,bd33-summary-header,#1f2334,2,themes/better-default/bd-legacy-gfx.xml,27
+Summary Pokémon portrait background colour,mn-sum-portrait,#10121b,1,themes/better-default/bd-legacy-gfx.xml,29
+Summary held item bar background colour,mn-sumitem,#10121b,2,themes/better-default/bd-legacy-gfx.xml,25
+"TRAINER CARD
+Trainer Card logo accent colour",mn-logo,#7aa2f7,1,themes/better-default/bd-legacy-gfx.xml,57
+Custom gym badge gallery colour,mn-card-art,#3f507a,1,themes/better-default/bd-legacy-typechart.xml,26
+"ENCOUNTER COUNTER
+Encounter counter background opacity",bd191-enc-opacity,Counter fill 100%,1,themes/better-default/bd-legacy-bd-encounter-source.xml,7
+Encounter counter accent colour,mn-enc-accent,#7aa2f7,7,"themes/better-default/bd-legacy-bd-encounter-source.xml, themes/better-default/hud/parts/encounter.xml",8
+Encounter counter menu background colour,mn-enc-menu,#191c2a,2,themes/better-default/hud/parts/encounter.xml,3
+Encounter counter label text colour,mn-enc-total,#9a9eb2,1,themes/better-default/ui-fonts.xml,1
+"BATTLE & STATUS
+Battle narration text colour",mn-battle-text,#ffffff,1,themes/better-default/fonts.xml,509
+Battle action selection highlight colour,bd31-battle-highlight,#7aa2f7,10,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/ui/battle.xml",176
+Battle panels and HP backgrounds,mn-battle,#1f2334,33,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd16-patterns.xml",55
+Super effective move indicator colour,mn-eff-se,#367c39,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-typechart.xml",29
+Not very effective move indicator colour,mn-eff-nve,#be443c,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-typechart.xml",29
+No effect move indicator colour,mn-eff-immune,#454b60,2,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/bd-legacy-typechart.xml",29
+Move effectiveness label text colour,mn-eff-text,#f3f1ea,5,themes/better-default/bd-legacy-gfx.xml,20
+Positive battle stat change colour,ui.color.statBoostFill,#4E925E,1,themes/better-default/ui/battle.xml,2
+Negative battle stat change colour,ui.color.statDropFill,#B35C52,1,themes/better-default/ui/battle.xml,1
+Healthy HP colour,mn-hp-high,#5ccb6b,10,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",37
+Low HP colour,mn-hp-mid,#f0c440,7,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",28
+Critical HP colour,mn-hp-low,#e8584e,13,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/party-bar.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",40
+EXP bar & ability colour,mn-exp,#79a8ff,6,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/info.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",19
+Empty bar colour,mn-bar-track,#000000,8,"themes/better-default/bd-legacy-gfx.xml, themes/better-default/hud/parts/party.xml, themes/better-default/ui/1x/ui.xml, themes/better-default/ui/2x/ui.xml",133
+Happiness progress bar colour,mn-happy,#b18cf0,1,themes/better-default/bd-legacy-gfx.xml,4
+Berry watering progress bar colour,mn-water,#4aa8ff,3,themes/better-default/bd-legacy-gfx.xml,21
+Positive status and Safari icon colour,mn-good,#56d245,3,"themes/better-default/fonts.xml, themes/better-default/hud/parts/info.xml",8
+Negative status indicator colour,mn-bad,#fc6a78,2,themes/better-default/fonts.xml,11
+"LOGIN
+Login panel background colour",bd6-login-panel,#131621,1,themes/better-default/main-widgets.xml,1
