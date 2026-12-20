@@ -1,3 +1,5 @@
+> **Development branch — not a stable release.** [Development archive and test records](docs/research/2026-12-20-development-archive.md) · [Published main branch](https://github.com/haqzo/better-default/tree/main)
+
 <h1 align="center">
   <img src="docs/branding/readme-header.png" alt="Better Default" width="610">
 </h1>
