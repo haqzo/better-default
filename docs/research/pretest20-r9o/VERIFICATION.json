@@ -1,0 +1,478 @@
+{
+  "PC": {
+    "coverage": {
+      "1x": {
+        "images": 5937,
+        "fonts": 302,
+        "assets": 158,
+        "stock_only_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "missing_paths": [],
+        "missing_file_paths": 0
+      },
+      "extension_parameters": 21,
+      "shared_extension_parameters": 0,
+      "review_targets": [],
+      "gtl_pairs": 224,
+      "gtl_review": 0,
+      "2x": {
+        "images": 5937,
+        "fonts": 302,
+        "assets": 158,
+        "stock_only_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "missing_paths": [],
+        "missing_file_paths": 0
+      }
+    },
+    "verification": {
+      "revision": "R9o",
+      "platform": "PC",
+      "preset_count": 16,
+      "visible_settings": 118,
+      "xml_files_parsed": 73,
+      "reachable_xml_files": 67,
+      "widget_definitions": 2182,
+      "progress_candidates": 77,
+      "modified_files": [
+        "info.xml",
+        "themes/better-default/bd-legacy-bd-176.xml",
+        "themes/better-default/bd-legacy-gfx.xml",
+        "themes/better-default/fonts.xml",
+        "themes/better-default/hud/1x/hud.xml",
+        "themes/better-default/hud/2x/hud.xml",
+        "themes/better-default/hud/parts/party.xml",
+        "themes/better-default/init.xml",
+        "themes/better-default/main-widgets.xml",
+        "themes/better-default/options.xml",
+        "themes/better-default/ui/1x/ui.xml",
+        "themes/better-default/ui/2x/ui.xml",
+        "themes/better-default/ui/broker.xml",
+        "themes/better-default/ui/components-data.xml",
+        "themes/better-default/ui/incubator.xml",
+        "themes/better-default/ui/main.xml",
+        "themes/better-default/ui/matchmaking.xml",
+        "themes/better-default/ui/monster-frame.xml",
+        "README.txt"
+      ],
+      "extensions": {
+        "Window-Size-Customizer-Pretest20-r9-PC.mod": "55dcd80dd91ce3a620f819d50223e4b2cc202fcb83c909c47a93f2bd7f4b70c1",
+        "Login-Backgrounds-Pretest20-r9-PC.mod": "01a2142a1628cd68b17ab0158310441d5366f60a8be17f1749e0d8de5500d3dc",
+        "Encounter-Counter-Artwork-Pretest20-r9-PC.mod": "4efde2ae5dc74f7a6115e9dccfc8a9ab05777aa79a4f66b7e0909a395c4bd5af",
+        "Transparent-Battle-HUD-Pretest20-r9-PC.mod": "5cfd703a8785fa52cffc4f6a690d72ed5ab246a5fd9689768a4b67c215c0b52e",
+        "Location-HUD-Pretest20-r9-PC.mod": "b4085326e427b61ae6d1f5dec8ecac5fdc444aa839e27d1fbc2163c09830f680"
+      },
+      "opaque_pairs": 208,
+      "minimum_ratio": 4.931,
+      "runtime": "pending",
+      "main_sha256": "6482e9c2908306150e6f00692de937872eb5b7afcfc7627f75186351a5b5c953"
+    },
+    "validation": {
+      "1x": {
+        "stock_paths": 2139,
+        "theme_paths": 2178,
+        "atlas_checks": 3395,
+        "inherited_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "errors": {
+          "missing_paths": [],
+          "missing_assets": [],
+          "late_image_refs": [],
+          "missing_fonts": [],
+          "missing_font_bases": [],
+          "new_unresolved": [],
+          "atlas_faults": []
+        }
+      },
+      "2x": {
+        "stock_paths": 2139,
+        "theme_paths": 2178,
+        "atlas_checks": 3395,
+        "inherited_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "errors": {
+          "missing_paths": [],
+          "missing_assets": [],
+          "late_image_refs": [],
+          "missing_fonts": [],
+          "missing_font_bases": [],
+          "new_unresolved": [],
+          "atlas_faults": []
+        }
+      },
+      "incomplete_presets": [],
+      "extension_targets": [
+        [
+          "Encounter-Counter-Artwork-Pretest20-r9-PC.mod",
+          "hud-encounter-panel/face/icon :: image",
+          true,
+          true
+        ],
+        [
+          "Encounter-Counter-Artwork-Pretest20-r9-PC.mod",
+          "hud-encounter-panel/body :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-PC.mod",
+          "hud-info :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-PC.mod",
+          "hud-info-place :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-PC.mod",
+          "hud-info-clock :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-PC.mod",
+          "hud-info-money :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-PC.mod",
+          "hud-info-status :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-PC.mod",
+          "hud-info-status/text :: background",
+          true,
+          true
+        ],
+        [
+          "Login-Backgrounds-Pretest20-r9-PC.mod",
+          "logingui :: background",
+          true,
+          true
+        ],
+        [
+          "Login-Backgrounds-Pretest20-r9-PC.mod",
+          "logingui :: overlay",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-PC.mod",
+          "battle-gui-enemy :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-PC.mod",
+          "battle-gui-float :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-PC.mod",
+          "battle-gui-self :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-PC.mod",
+          "battle-gui-self-slim :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-PC.mod",
+          "battle-gui-boss :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-PC.mod",
+          "battle-panel :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-PC.mod",
+          "battle-frame :: background",
+          true,
+          true
+        ],
+        [
+          "Window-Size-Customizer-Pretest20-r9-PC.mod",
+          "inventory-tabbedframe/dialoglayout/tabbedpane :: minHeight",
+          true,
+          true
+        ],
+        [
+          "Window-Size-Customizer-Pretest20-r9-PC.mod",
+          "monsterdex-frame/dialoglayout/scrollpane :: minHeight",
+          true,
+          true
+        ],
+        [
+          "Window-Size-Customizer-Pretest20-r9-PC.mod",
+          "matchmakingframe :: minHeight",
+          true,
+          true
+        ],
+        [
+          "Window-Size-Customizer-Pretest20-r9-PC.mod",
+          "matchmaking-stats-frame :: minHeight",
+          true,
+          true
+        ]
+      ],
+      "collisions": {},
+      "review": []
+    }
+  },
+  "Mobile": {
+    "coverage": {
+      "1x": {
+        "images": 8428,
+        "fonts": 370,
+        "assets": 170,
+        "stock_only_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "missing_paths": [],
+        "missing_file_paths": 0
+      },
+      "extension_parameters": 16,
+      "shared_extension_parameters": 0,
+      "review_targets": [],
+      "gtl_pairs": 784,
+      "gtl_review": 0,
+      "2x": {
+        "images": 8428,
+        "fonts": 370,
+        "assets": 170,
+        "stock_only_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "missing_paths": [],
+        "missing_file_paths": 0
+      }
+    },
+    "verification": {
+      "revision": "R9o",
+      "platform": "Mobile",
+      "preset_count": 16,
+      "visible_settings": 118,
+      "xml_files_parsed": 135,
+      "reachable_xml_files": 109,
+      "widget_definitions": 3668,
+      "progress_candidates": 122,
+      "modified_files": [
+        "info.xml",
+        "themes/better-default/bd-legacy-bd-176.xml",
+        "themes/better-default/fonts.xml",
+        "themes/better-default/hud/1x/hud.xml",
+        "themes/better-default/hud/2x/hud.xml",
+        "themes/better-default/init.xml",
+        "themes/better-default/main-widgets.xml",
+        "themes/better-default/options.xml",
+        "themes/better-default/ui/1x/ui.xml",
+        "themes/better-default/ui/2x/ui.xml",
+        "themes/better-default/ui/broker.xml",
+        "themes/better-default/ui/components-data.xml",
+        "themes/better-default/ui/incubator.xml",
+        "themes/better-default/ui/main.xml",
+        "themes/better-default/ui/matchmaking.xml",
+        "themes/better-default/ui/monster-dex.xml",
+        "themes/better-default/ui/monster-frame.xml",
+        "themes/better-default-mobile/android.xml",
+        "themes/better-default-mobile/bd-legacy-gfx-mobile.xml",
+        "themes/better-default-mobile/bd-legacy-gfx.xml",
+        "themes/better-default-mobile/fonts.xml",
+        "themes/better-default-mobile/hud/1x/hud.xml",
+        "themes/better-default-mobile/hud/2x/hud.xml",
+        "themes/better-default-mobile/hud/parts/party-sheet.xml",
+        "themes/better-default-mobile/options.xml",
+        "themes/better-default-mobile/ui/1x/ui.xml",
+        "themes/better-default-mobile/ui/2x/ui.xml",
+        "themes/better-default-mobile/ui/android-broker.xml",
+        "themes/better-default-mobile/ui/android-event.xml",
+        "themes/better-default-mobile/ui/android-incubator.xml",
+        "themes/better-default-mobile/ui/android-matchmaking.xml",
+        "themes/better-default-mobile/ui/android-monster-dex.xml",
+        "themes/better-default-mobile/ui/android-monster-frame.xml",
+        "README.txt"
+      ],
+      "extensions": {
+        "Login-Backgrounds-Pretest20-r9-Mobile.zip": "060519aabea073661fd2f0c8e615bff06bc95137af5fd0495cd57072a6eb6750",
+        "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip": "19280992656c277e82cd08f94665524ce1d9098938532778d665070dfc37ab72",
+        "Encounter-Counter-Artwork-Pretest20-r9-Mobile.zip": "e3907c78479f9dee5ad5ac29a3a5c33baaf6b56f0c6f44dec1fcb13260786a3c",
+        "Location-HUD-Pretest20-r9-Mobile.zip": "709ea496811c0ccfeb3ea3efb36bbc42d1f0c871860a03625a3ed23888f021f3"
+      },
+      "opaque_pairs": 208,
+      "minimum_ratio": 4.931,
+      "runtime": "pending",
+      "main_sha256": "0d96424b4052b92023f9f189c42daa1cd533f72c7b867cbbd0303b1b274ffb6a"
+    },
+    "validation": {
+      "1x": {
+        "stock_paths": 3631,
+        "theme_paths": 3658,
+        "atlas_checks": 4937,
+        "inherited_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "errors": {
+          "missing_paths": [],
+          "missing_assets": [],
+          "late_image_refs": [],
+          "missing_fonts": [],
+          "missing_font_bases": [],
+          "new_unresolved": [],
+          "atlas_faults": []
+        }
+      },
+      "2x": {
+        "stock_paths": 3631,
+        "theme_paths": 3658,
+        "atlas_checks": 4937,
+        "inherited_patterns": [
+          "combobox.display.*",
+          "tree-button.*",
+          "treepathdisplay.node.*"
+        ],
+        "errors": {
+          "missing_paths": [],
+          "missing_assets": [],
+          "late_image_refs": [],
+          "missing_fonts": [],
+          "missing_font_bases": [],
+          "new_unresolved": [],
+          "atlas_faults": []
+        }
+      },
+      "incomplete_presets": [],
+      "extension_targets": [
+        [
+          "Encounter-Counter-Artwork-Pretest20-r9-Mobile.zip",
+          "hud-encounter-card-icon :: image",
+          true,
+          true
+        ],
+        [
+          "Encounter-Counter-Artwork-Pretest20-r9-Mobile.zip",
+          "hud-encounter-card :: overlay",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-Mobile.zip",
+          "hud-info :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-Mobile.zip",
+          "hud-info-place :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-Mobile.zip",
+          "hud-info-clock :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-Mobile.zip",
+          "hud-info-money :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-Mobile.zip",
+          "hud-info-status :: background",
+          true,
+          true
+        ],
+        [
+          "Location-HUD-Pretest20-r9-Mobile.zip",
+          "hud-info-status/text :: background",
+          true,
+          true
+        ],
+        [
+          "Login-Backgrounds-Pretest20-r9-Mobile.zip",
+          "logingui :: background",
+          true,
+          true
+        ],
+        [
+          "Login-Backgrounds-Pretest20-r9-Mobile.zip",
+          "logingui :: overlay",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip",
+          "battle-gui-enemy :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip",
+          "battle-gui-float :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip",
+          "battle-gui-self :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip",
+          "battle-gui-self-slim :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip",
+          "battle-gui-boss :: background",
+          true,
+          true
+        ],
+        [
+          "Transparent-Battle-HUD-Pretest20-r9-Mobile.zip",
+          "battle-frame :: background",
+          true,
+          true
+        ]
+      ],
+      "collisions": {},
+      "review": []
+    }
+  }
+}
