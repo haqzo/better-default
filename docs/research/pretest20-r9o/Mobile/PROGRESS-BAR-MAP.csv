@@ -1,0 +1,123 @@
+file,widget path,inherits,images,fonts,constants,layout,changed direct images from R9m
+themes/better-default-mobile/android.xml,confirm-panel/progressbar,-defaults,"bd9n.mobile.green, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",22pt-gray,,"border=0,0, minWidth=350, minHeight=80","bdlegacy.mobile.progress.green.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/android.xml,logingui/login-panel/progressbar,-defaults,"bd9n.mobile.green, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",22pt-gray,,"border=0,0, minWidth=350, minHeight=80","bdlegacy.mobile.progress.green.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/android.xml,mobile-breed-group/monster-slot/slot-health-progressbar,-defaults,,,,"border=0, minWidth=100",
+themes/better-default-mobile/android.xml,breed-window/breed-group1/monster-slot/slot-health-progressbar,-defaults,,,,"border=0, minWidth=100",
+themes/better-default-mobile/android.xml,breed-window/breed-group2/monster-slot/slot-health-progressbar,-defaults,,,,"border=0, minWidth=100",
+themes/better-default-mobile/hud/parts/battle-band.xml,hud-battle-band-clock-bar-self,base-bar,"none, hud-battle-band-clock-bar-self.fill",,,,
+themes/better-default-mobile/hud/parts/battle-band.xml,hud-battle-band-clock-bar-foe,base-bar,"none, hud-battle-band-clock-bar-foe.fill",,,,
+themes/better-default-mobile/hud/parts/battle-band.xml,hud-battle-band-battery-level,base-bar,"none, hud-battle-band-battery-level.fill",,,"border=7,3,8,7",
+themes/better-default-mobile/hud/parts/party-column.xml,hud-party-slot/hp/bar,base-bar,"hud-party-slot.hp-fill, hud-party-slot.hp-trail",,,"minHeight=6, maxHeight=6",
+themes/better-default-mobile/hud/parts/party-sheet.xml,hud-party-card/hp,base-bar,"hud-party-card.track, hud-party-card.hp.fill, hud-party-card.hp.trail",,,,
+themes/better-default-mobile/hud/parts/party-sheet.xml,hud-party-card/exp,base-bar,"hud-party-card.exp.track, hud-party-card.exp.fill",,,,
+themes/better-default-mobile/ui/android-battle.xml,time-progressbar,-defaults,bdwild.time-progressbar.*,med-noshadow-18-white,,"border=background.border, minWidth=100",
+themes/better-default-mobile/ui/android-broker.xml,broker-table/progressbar,-defaults,"bd9n.mobile.blue, bdlegacy.mobile.box.dark1.50",med-noshadow-16-white,,"border=background.border, minWidth=100","bdlegacy.mobile.progress.progressImage, bdlegacy.mobile.box.dark1.50"
+themes/better-default-mobile/ui/android-broker.xml,broker-table/progressbar-100,progressbar,bdlegacy.mobile.progress.gtl.100.progressImage,,,,
+themes/better-default-mobile/ui/android-broker.xml,broker-table/progressbar-80,progressbar,bdlegacy.mobile.progress.gtl.80.progressImage,,,,
+themes/better-default-mobile/ui/android-broker.xml,broker-table/progressbar-60,progressbar,bdlegacy.mobile.progress.gtl.60.progressImage,,,,
+themes/better-default-mobile/ui/android-broker.xml,broker-table/progressbar-40,progressbar,bdlegacy.mobile.progress.gtl.40.progressImage,,,,
+themes/better-default-mobile/ui/android-broker.xml,broker-table/progressbar-20,progressbar,bdlegacy.mobile.progress.gtl.20.progressImage,,,,
+themes/better-default-mobile/ui/android-broker.xml,broker-table/market-stack-progressbar,,bdwild.progress-white.*,,,,
+themes/better-default-mobile/ui/android-broker.xml,broker-table/monster-slot/slot-health-progressbar,-defaults,,,,"border=0, minWidth=100",
+themes/better-default-mobile/ui/android-components-game.xml,base-monster-icon/hp,base-bar-hp,,,,minHeight=8,
+themes/better-default-mobile/ui/android-components-game.xml,base-monster-button/base-monster-icon/hp,base-bar-hp,,,,minHeight=8,
+themes/better-default-mobile/ui/android-event.xml,event-tracker/event-progressbar,-defaults,bd9n.white.*,,,"fadeDurationShow=200, fadeDurationHide=200, border=background.border, minWidth=200",bdwild.progressbar-white.*
+themes/better-default-mobile/ui/android-event.xml,event-tracker/event-progressbar-halloween,event-progressbar,"bd9n.mobile.halloween, none, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.halloween.progressImage, none, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-event.xml,event-tracker/event-progressbar-halloween-pumpcat,event-progressbar,"bd9n.mobile.orange, none, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.orange.progressImage, none, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-event.xml,event-tracker/event-progressbar-xmas-hunt,event-progressbar,"bd9n.mobile.darkviolet, none, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.darkviolet.progressImage, none, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-event.xml,event-tracker/event-progressbar-cny-raids,event-progressbar,"bd9n.mobile.darkred, none, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.darkred.progressImage, none, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-event.xml,event-tracker/event-progressbar-cny-coop,event-progressbar,"bd9n.mobile.darkred, none, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.darkred.progressImage, none, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-incubator.xml,incubator-frame/incubator-main-table/incubator-slot/incubator-temporary-uses,-defaults,bd9n.green.*,,,"border=background.border, minWidth=100",bdwild.mi-hpbar-green.*
+themes/better-default-mobile/ui/android-matchmaking.xml,matchmakingframe/tabbedpane/container/dialoglayout/tier-mode/progressbar,-defaults,bd9n.blue.*,,,"border=background.border, minWidth=100, minHeight=9",bdwild.mi-xpbar.*
+themes/better-default-mobile/ui/android-matchmaking.xml,game-mode/progressbar,-defaults,bd9n.blue.*,,,"border=background.border, minWidth=100, minHeight=18",bdwild.mi-xpbar.*
+themes/better-default-mobile/ui/android-matchmaking.xml,mm-rental-window/dialoglayout/progressbar-blue,-defaults,bd9n.blue.*,,,"border=0,0,0,0, minWidth=200, minHeight=8, maxHeight=8",bdwild.mi-xpbar.*
+themes/better-default-mobile/ui/android-matchmaking.xml,mm-rental-window/dialoglayout/progressbar-green,-defaults,bd9n.green.*,,,"border=0,0,0,0, minWidth=200, minHeight=8, maxHeight=8",bdwild.mi-hpbar-green.*
+themes/better-default-mobile/ui/android-matchmaking.xml,reward-slot-inprogress,-defaults,bdlegacy.ui-inputbox.yellow,med-noshadow-18-white,,"minWidth=100, minHeight=100, border=6,0,3,0",
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar,-defaults,,,,"minWidth=250, minHeight=15",
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar-hp,progressbar,bdwild.bd-sb-hp.*,,,,
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar-attack,progressbar,bdwild.bd-sb-attack.*,,,,
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar-defense,progressbar,bdwild.bd-sb-defense.*,,,,
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar-spatk,progressbar,bdwild.bd-sb-spatk.*,,,,
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar-spdef,progressbar,bdwild.bd-sb-spdef.*,,,,
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar-speed,progressbar,bdwild.bd-sb-speed.*,,,,
+themes/better-default-mobile/ui/android-monster-dex.xml,label-area-monsterdex/stat-widget/progressbar-total,progressbar,bdwild.bd-pbar-white.*,,,,bdwild.progressbar-white.*
+themes/better-default-mobile/ui/android-monster-dex.xml,monsterdex-frame/dialoglayout/progressbar-base,-defaults,,,,"border=0,0,0,0, minWidth=180, minHeight=16, maxHeight=16",
+themes/better-default-mobile/ui/android-monster-dex.xml,monsterdex-frame/dialoglayout/progressbar-blue,progressbar-base,bdwild.bd-pbar-caught.*,,,,bdwild.mi-xpbar.*
+themes/better-default-mobile/ui/android-monster-dex.xml,monsterdex-frame/dialoglayout/progressbar-green,progressbar-base,bdwild.bd-pbar-ot.*,,,,bdwild.mi-hpbar-green.*
+themes/better-default-mobile/ui/android-monster-dex.xml,monsterdex-frame/dialoglayout/progressbar-white,progressbar-base,bdwild.bd-pbar-white.*,,,,bdwild.progressbar-white.*
+themes/better-default-mobile/ui/android-monster-dex.xml,monsterdex-frame/dialoglayout/progressbar-pink,progressbar-base,bdwild.bd-pbar-alpha.*,,,,bdwild.mi-hpbar.*
+themes/better-default-mobile/ui/android-monster-dex.xml,monsterdex-frame/dialoglayout/progressbar-gold,progressbar-base,bdwild.bd-pbar-shiny.*,,,,bdwild.progressbar-gold.*
+themes/better-default-mobile/ui/android-monster-dex.xml,monsterdex-frame/dialoglayout/progressbar-orange,progressbar-base,bdwild.bd-pbar-costume.*,,,,bdwild.progressbar-orange.*
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-xp-progressbar,-defaults,"bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay, bdlegacy.mobile.progress.progressImage",,,"border=0,0",
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-hp-progressbar,-defaults,"bdlegacy.mobile.progress.green.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,"border=0,0,0,0, minWidth=50",
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-hp-progressbar-orange,-defaults,"bdlegacy.mobile.progress.orange.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,"border=0,0, minWidth=50",
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-hp-progressbar-red,-defaults,"bdlegacy.mobile.progress.red.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,"border=0,0, minWidth=50","bdlegacy.mobile.progress.green.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-happiness-progressbar,-defaults,"bdlegacy.mobile.progress.violet.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,"border=0,0, minWidth=50",
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-progressbar-contest-0,-defaults,"bd9n.mobile.red, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.green.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-progressbar-contest-1,-defaults,"bd9n.mobile.blue, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.orange.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-progressbar-contest-2,-defaults,"bd9n.mobile.pink, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.violet.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-progressbar-contest-3,-defaults,"bd9n.mobile.green, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-progressbar-contest-4,-defaults,"bd9n.mobile.yellow, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.yellow.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-monster-frame.xml,monsterframe-progressbar-contest-total,-defaults,"bd9n.mobile.white, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay",,,,"bdlegacy.mobile.progress.darkblue.progressImage, bdlegacy.mobile.progress.background, bdlegacy.mobile.progress.overlay"
+themes/better-default-mobile/ui/android-party.xml,monster-slot/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default-mobile/ui/android-party.xml,monster-slot-orange/slot-health-progressbar,-defaults,bdwild.mi-hpbar-orange.*,,,"border=background.border, minWidth=100",
+themes/better-default-mobile/ui/android-party.xml,monster-slot-red/slot-health-progressbar,-defaults,bdwild.mi-hpbar.*,,,"border=background.border, minWidth=100",
+themes/better-default-mobile/ui/android-party.xml,monster-slot-purple/slot-health-progressbar,-defaults,bdwild.mi-hpbar.*,,,"border=background.border, minWidth=100",
+themes/better-default-mobile/ui/android-pc.xml,pc-frame/container/scrollpane/dialoglayout/pc-slot/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default-mobile/ui/android-pc.xml,pc-frame/container/dialoglayout/pc-slot/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default-mobile/ui/android-pc.xml,monster-slot-pc/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default/init.xml,rangeslider,-defaults,bd9n.blue.*,,,"border=0,0,0,0, minWidth=100",bdwild.progressbar.*
+themes/better-default/init.xml,button,-defaults,"bdwild.ui-button.*, bdlegacy.ui-button.progressbar",pb-dark,,"border=7,0",
+themes/better-default/init.xml,confirm-panel/progressbar,-defaults,bd9n.blue.*,,,minWidth=100,bdwild.progressbar.*
+themes/better-default/init.xml,confirm-panel/container/progressbar,-defaults,bd9n.blue.*,,,minWidth=100,bdwild.progressbar.*
+themes/better-default/init.xml,gtl-buy-panel/progressbar,-defaults,bd9n.blue.*,,,minWidth=100,bdwild.progressbar.*
+themes/better-default/init.xml,gtl-buy-panel/container/progressbar,-defaults,bd9n.blue.*,,,minWidth=100,bdwild.progressbar.*
+themes/better-default/main-widgets.xml,maingui/event-progressbar,-defaults,bd9n.white.*,,,"fadeDurationShow=200, fadeDurationHide=200, border=background.border, minWidth=300, minHeight=18",bdwild.progressbar-white.*
+themes/better-default/main-widgets.xml,maingui/event-progressbar-halloween,event-progressbar,bd9n.orange.*,,,,bdwild.progressbar-orange.*
+themes/better-default/main-widgets.xml,logingui/login-panel/progressbar,-defaults,bd9n.blue.*,,,minWidth=100,bdwild.progressbar.*
+themes/better-default/main-widgets.xml,event-tracker/event-progressbar,-defaults,bd9n.white.*,,,"fadeDurationShow=200, fadeDurationHide=200, border=background.border, minWidth=200, minHeight=12",bdwild.progressbar-white.*
+themes/better-default/main-widgets.xml,event-tracker/event-progressbar-halloween,event-progressbar,bd9n.halloween.*,,,,bdwild.progressbar-halloween.*
+themes/better-default/main-widgets.xml,event-tracker/event-progressbar-halloween-pumpcat,event-progressbar,bd9n.orange.*,,,,bdwild.progressbar-orange.*
+themes/better-default/main-widgets.xml,event-tracker/event-progressbar-xmas-hunt,event-progressbar,bd9n.violet.*,,,,bdwild.progressbar-violet.*
+themes/better-default/main-widgets.xml,event-tracker/event-progressbar-cny-raids,event-progressbar,bd9n.darkred.*,,,,bdwild.progressbar-darkred.*
+themes/better-default/main-widgets.xml,event-tracker/event-progressbar-cny-coop,event-progressbar,bd9n.darkred.*,,,,bdwild.progressbar-darkred.*
+themes/better-default/main-widgets.xml,trainercard/dialoglayout/progressbar,-defaults,bd9n.blue.*,,,"border=background.border, minWidth=100, minHeight=18",bdwild.xp-progressbar.*
+themes/better-default/main-widgets.xml,channelwidget/dialoglayout/progressbar,-defaults,bd9n.blue.*,,,"border=background.border, minWidth=100, minHeight=18",bdwild.progressbar.*
+themes/better-default/ui/battle.xml,time-progressbar,-defaults,bdwild.time-progressbar.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/battle.xml,health-progressbar,-defaults,bdwild.health-progressbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/battle.xml,health-progressbar-orange,-defaults,bdwild.health-progressbar-orange.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/battle.xml,health-progressbar-red,-defaults,bdwild.health-progressbar.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/battle.xml,xp-progressbar,-defaults,bdwild.xp-progressbar.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/broker.xml,broker-table/market-stack-progressbar,-defaults,bdwild.progress-white.*,,,"fadeDurationShow=200, fadeDurationHide=200, border=2,4, minWidth=200",
+themes/better-default/ui/components-data.xml,base-bar,-defaults,"ui.style.bar.track, bd9n.generic",,,,"ui.style.bar.track, ui.style.bar.exp"
+themes/better-default/ui/components-data.xml,base-bar-hp,base-bar,base-bar-hp.fill,,,,
+themes/better-default/ui/components-game.xml,base-monster-icon/hp,base-bar-hp,,,,minHeight=4,
+themes/better-default/ui/contest.xml,contestgui/contestresultmeter/smoothprogressbar,-defaults,bdwild.progress.*,,,border=0,
+themes/better-default/ui/contest.xml,love-meter,-defaults,bdwild.ui-contest-progress.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/main.xml,countdown-progressbar,-defaults,bd9n.blue.*,,,"border=background.border, minWidth=100",bdwild.mi-xpbar.*
+themes/better-default/ui/matchmaking.xml,game-mode/progressbar,-defaults,bd9n.blue.*,,,"border=background.border, minWidth=100, minHeight=9",bdwild.mi-xpbar.*
+themes/better-default/ui/matchmaking.xml,mm-rental-window/dialoglayout/progressbar-blue,-defaults,bd9n.blue.*,,,"border=0,0,0,0, minWidth=200, minHeight=8, maxHeight=8",bdwild.mi-xpbar.*
+themes/better-default/ui/matchmaking.xml,mm-rental-window/dialoglayout/progressbar-green,-defaults,bd9n.green.*,,,"border=0,0,0,0, minWidth=200, minHeight=8, maxHeight=8",bdwild.mi-hpbar-green.*
+themes/better-default/ui/matchmaking.xml,reward-slot-inprogress,-defaults,bdlegacy.ui-inputbox.yellow,pb-dark,,"minWidth=48, minHeight=48, border=6,0,3,0",
+themes/better-default/ui/misc.xml,breed-group/monster-slot/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/misc.xml,item-slot/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/monster-frame.xml,monsterframe-xp-progressbar,-defaults,bdwild.mi-xpbar.*,,,"border=0,0, minWidth=50",
+themes/better-default/ui/monster-frame.xml,monsterframe-hp-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=0,0,0,0, minWidth=50",
+themes/better-default/ui/monster-frame.xml,monsterframe-hp-progressbar-orange,-defaults,bdwild.mi-hpbar-orange.*,,,"border=0,0, minWidth=50",
+themes/better-default/ui/monster-frame.xml,monsterframe-hp-progressbar-red,-defaults,bdwild.mi-hpbar.*,,,"border=0,0, minWidth=50",
+themes/better-default/ui/monster-frame.xml,monsterframe-happiness-progressbar,-defaults,bdwild.mi-hpbar-violet.*,,,"border=0,0, minWidth=50",
+themes/better-default/ui/monster-frame.xml,monsterframe-progressbar-contest-0,-defaults,bd9n.red.*,,,,bdwild.mi-hpbar.*
+themes/better-default/ui/monster-frame.xml,monsterframe-progressbar-contest-1,-defaults,bd9n.blue.*,,,,bdwild.mi-xpbar.*
+themes/better-default/ui/monster-frame.xml,monsterframe-progressbar-contest-2,-defaults,bd9n.pink.*,,,,bdwild.bd-pbar-pink.*
+themes/better-default/ui/monster-frame.xml,monsterframe-progressbar-contest-3,-defaults,bd9n.green.*,,,,bdwild.mi-hpbar-green.*
+themes/better-default/ui/monster-frame.xml,monsterframe-progressbar-contest-4,-defaults,bd9n.yellow.*,,,,bdwild.mi-hpbar-orange.*
+themes/better-default/ui/monster-frame.xml,monsterframe-progressbar-contest-total,-defaults,bd9n.white.*,,,,bdwild.bd-pbar-white.*
+themes/better-default/ui/party.xml,monster-slot/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-orange/slot-health-progressbar,-defaults,bdwild.mi-hpbar-orange.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-red/slot-health-progressbar,-defaults,bdwild.mi-hpbar.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-purple/slot-health-progressbar,-defaults,bdwild.mi-hpbar.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-h/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-h-orange/slot-health-progressbar,-defaults,bdwild.mi-hpbar-orange.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-h-red/slot-health-progressbar,-defaults,bdwild.mi-hpbar.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-h-purple/slot-health-progressbar,-defaults,bdwild.mi-hpbar.*,,,"border=background.border, minWidth=100",
+themes/better-default/ui/party.xml,monster-slot-selected/slot-health-progressbar,-defaults,bdwild.mi-hpbar-green.*,,,"border=background.border, minWidth=100",
