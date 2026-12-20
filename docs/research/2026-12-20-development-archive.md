@@ -25,6 +25,19 @@ c47d4194693e73b51734f0fce79bd24b0f877480603ee851e546aba255b781ff  Better-Default
 
 Previous R9 revisions and research continuations are historical references, not latest candidates. Retain the full atlas and original test sources privately; no client or third-party assets are embedded in these public research records. Manual qualification is pending on PC and mobile.
 
+## Detailed mappings
+
+| Research | PC | Mobile |
+|---|---|---|
+| Settings → surfaces | [CSV](pretest20-r9o/PC/SETTING-SURFACE-MAP.csv) | [CSV](pretest20-r9o/Mobile/SETTING-SURFACE-MAP.csv) |
+| Progress bar candidates | [CSV](pretest20-r9o/PC/PROGRESS-BAR-MAP.csv) | [CSV](pretest20-r9o/Mobile/PROGRESS-BAR-MAP.csv) |
+| Complete preset values | [JSON](pretest20-r9o/PC/PRESET-PALETTES.json) | [JSON](pretest20-r9o/Mobile/PRESET-PALETTES.json) |
+
+- [Historical mobile compatibility](2026-11-mobile-theme-compatibility.md)
+- [Deferred standalone theme concepts](FUTURE-THEME-ROADMAP.md)
+
+Full raw client comparisons and the interactive atlas are kept in the private research kit. Do not equate static mappings with an actual run of every screen.
+
 ## Branch workflow
 
 - `main`: approved, published code, documentation and releases.
