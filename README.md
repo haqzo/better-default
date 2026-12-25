@@ -2,127 +2,69 @@
   <img src="docs/branding/readme-header.png" alt="Better Default" width="610">
 </h1>
 
-PokeMMO's default theme, cleaned up and restyled to match the newer HUD while keeping the familiar layout. Better Default includes **13 presets**, an integrated **Type Chart**, and **83 desktop customization options** — 67 colour options and 16 additional settings — all in one theme. There is also a **Mobile Beta** for phones and tablets (Android and iPhone / iPad).
+Better Default is a customizable PokeMMO theme that keeps the familiar Default layout while giving the interface a cleaner, more cohesive appearance.
 
-**PC · Mobile Beta (Android / iOS)**
+**PC · Mobile (Android / iOS)**
 
 [![Latest release](https://img.shields.io/github/v/release/haqzo/better-default?style=flat-square)](https://github.com/haqzo/better-default/releases) [![Release downloads](https://img.shields.io/github/downloads/haqzo/better-default/total?style=flat-square)](https://github.com/haqzo/better-default/releases) [![Stars](https://img.shields.io/github/stars/haqzo/better-default?style=flat-square)](https://github.com/haqzo/better-default/stargazers)
 
-[Downloads](https://github.com/haqzo/better-default/releases/latest) · [Installation (PC)](#install--update-pc) · [Mobile Beta](#mobile-beta) · [Theme settings](#theme-settings) · [What's new](#whats-new-in-190) · [Changelog](CHANGELOG.md)
+[Downloads](https://github.com/haqzo/better-default/releases) · [Installation](#installation) · [Theme settings](#theme-settings) · [What's new](#whats-new-in-200) · [Changelog](CHANGELOG.md)
 
-## Latest stable release — Better Default 1.9.0 (Revision 12)
+## Better Default 2.0 — Revision 13
 
-**New in 1.9.0:** Revision 12 compatibility for the December 16 PokeMMO interface rework, updated HUD styling, new colour and opacity options, restored Bag/PC/Trainer Card layouts, and recoloured mobile controls. The 13 Better Default presets remain, plus four game-derived presets. See [What's new in 1.9.0](#whats-new-in-190). Desktop dev07 was owner-tested on Linux; the updated Mobile Beta has passed static checks but has not yet been tested on a device.
+A major redesign of Better Default, with a new satin-glass appearance, refined palettes, improved interface consistency and support for PokeMMO Theme Revision 13.
 
-![Better Default – trainer card with the header band and the Type Chart](screenshots/1.8.0/pc-1-trainer-card-header-typechart.png)
+The PC and Mobile editions retain their respective native layouts while sharing the Better Default design direction.
 
 ## Download
 
-Get the latest `.mod` files from the [GitHub Releases page](https://github.com/haqzo/better-default/releases/latest):
+Visit the [GitHub Releases page](https://github.com/haqzo/better-default/releases) and select the package for your platform. Check that the release supports your current PokeMMO theme revision.
 
-| File | For |
-|---|---|
-| `Better-Default-1.9.0.mod` | **PC** |
-| `Better-Default-1.9.0-Mobile-Beta.zip` | **Phones and tablets, Android and iPhone / iPad — BETA**. The `.zip` is the mod itself: import it as it is, don't unzip it. |
+## Installation
 
-Enable only **one** Better Default mod at a time.
+### PC
 
-## Install / update (PC)
+1. Close PokeMMO and remove or disable older Better Default packages.
+2. Place the downloaded mod in `<PokeMMO>/data/mods/` without extracting it.
+3. Start PokeMMO and enable the mod in **Mod Management**.
+4. Select Better Default in **Settings → Interface → Theme**.
+5. Open **Theme Settings** and apply your preferred preset.
+6. Restart if prompted.
 
-1. Close PokeMMO.
-2. Place the downloaded `.mod` file in `<PokeMMO>/data/mods/`. **Do not unzip it.**
-3. Start PokeMMO and open **Mod Management**. Enable Better Default.
-4. Go to **Settings → Interface → Theme** and select **Better Default**.
-5. Open **Settings → Interface → Theme Settings** to customize the theme and choose a preset.
-6. Press **Apply Theme Preset** after updating, so the new settings receive the selected preset's values.
-7. Restart PokeMMO if prompted.
+### Mobile
 
-When updating, remove older Better Default `.mod` files from the mods folder first so you don't accidentally enable an outdated copy.
+1. Download the Mobile edition without extracting the archive.
+2. Open **Mod Management → Import Mod** and select the downloaded package.
+3. Disable older Better Default packages and enable the new one.
+4. Select the Mobile edition in **Settings → Interface → Theme**.
+5. Apply your preferred preset and restart if prompted.
+
+Applying a preset resets its customized values. Enable only one Better Default edition at a time.
 
 ## Theme settings
 
-There is just **one theme: Better Default**. Its appearance is controlled through **Settings → Interface → Theme Settings**, so you can customize the look without switching between separate theme versions.
+Customize Better Default through **Settings → Interface → Theme Settings**.
 
-- **Battle backdrop:** choose **Battle band** (the dark band behind battle buttons and messages) or **No backdrop**.
-- **Login screen:** choose **Better Default backdrop**, **Better Default backdrop (no sparkles)**, or **Game login scene** (PokeMMO's own animated login scene).
-- **Type Chart:** show the integrated Type Chart when hovering over your Trainer Card name, **always show** it under the card, or turn it off.
-- **Bag pocket style:** choose from seven selection styles — Pill, Underline, Underline with faint buttons, Underline only, Pill + underline, Accent ring, or Accent ring + underline.
-- **Window borders:** choose No border, Faint, Medium, or Strong, with Thin or Thick width and a customizable border colour.
-- **Trainer card header:** Header band (the top of the card in the date band colour) or Plain card.
-- **Stat bars:** the Pokédex Base Stats bars in their stat colours, in soft colours, or all in your Accent colour.
+- Satin-glass styling and a Classic appearance.
+- Colour palettes, accents and interface colours.
+- Window, panel and HUD transparency.
+- Battle HUD, HP and EXP bar styling.
+- Login appearance and other interface customization.
 
-### Customization
+Choose a preset as a starting point and adjust the available options to your preference. Some settings differ between PC and Mobile to accommodate their native layouts.
 
-Better Default has **83 options in total**:
+## What's new in 2.0.0
 
-- **67 colour options** for the theme's interface colours.
-- **16 additional settings** for elements such as the battle backdrop, login screen, Type Chart, Bag pocket style, window borders, trainer card header, stat bars, encounter counter, Bag and Pokédex heights, selection ring, selected highlight, and window/panel edges.
+- Updated for Theme Revision 13.
+- New satin-glass design direction with a Classic alternative.
+- Refined colour palettes, including light and dark appearances, Catppuccin and Tokyo Night.
+- Restyled HUD, buttons, panels, selection states and popups.
+- Refined battle interface, HP/EXP bars and stat-change indicators.
+- Improved Bag, Pokémon Summary, PC Storage, Pokédex and other interface surfaces.
+- Reworked customization and preset organization.
+- Mobile-specific styling that retains native touch controls and layouts.
 
-The **13 Better Default presets** and four game-derived presets set the theme options, so you can start with a preset and customize from there.
-
-### Presets
-
-The four additional game-derived presets are Standard, Colour-blind safe, High contrast, and High contrast + colour-blind safe.
-
-- Better Default
-- PokeMMO Gold
-- Amethyst
-- Emerald
-- Sakura
-- Ember
-- Arctic
-- Crimson
-- Graphite
-- OLED Black
-- Catppuccin Mocha
-- Tokyo Night
-- Better Default + high-contrast bars
-
-Existing presets have also been refined. PokeMMO Gold now uses the game's own gold, Amethyst is deeper purple, Emerald is greener, Sakura is softer pink, Ember is more orange, Crimson is deeper red, and OLED Black now uses true black windows.
-
-## Mobile Beta
-
-Better Default has a version for **phones and tablets**. It is still a **beta**, so it comes as its own file: `Better-Default-1.9.0-Mobile-Beta.zip` (one file for Android and iPhone / iPad).
-
-It uses the game's own phone layout (big touch buttons, full-screen windows), drawn in the Better Default style with the same colours and the same 13 Better Default presets and four game-derived presets as on PC.
-
-![Mobile Beta – battle move buttons and effectiveness labels](screenshots/1.7.5-mobile/10-battle-moves.jpg)
-
-### Install (phone / tablet)
-
-1. Download `Better-Default-1.9.0-Mobile-Beta.zip` to your phone. **Do not unzip it** (on iPhone, don't tap it in the Files app — Files would unpack it). It's about 10 MB; a much smaller file means the download went wrong.
-2. In PokeMMO open **Mod Management → Import Mod** and pick the `.zip`. Remove or disable other Better Default mods.
-3. Enable **Better Default**.
-4. Go to **Settings → Interface → Theme**, select **Better Default (Mobile Beta)** and restart.
-5. Press **Apply Theme Preset** once.
-
-### What's drawn for the phone
-
-- **Full-screen windows** also fill the strip under the game area, so there's no black band at the bottom of the screen.
-- **Rounder corners** made for touch, and the new HUD's **line icons** on the phone buttons.
-- **Pokémon Summary:** tab buttons with icons (the open page is a bright tile with an Accent border, the others are faint), dark patterned move cards with an Accent stripe, and a small gap between the value boxes.
-- **Battle:** move buttons as big type tags (type colour, soft gradient, type symbol); sharp effectiveness labels (Super effective, Effective, Not very effective, Immune, Status) that fit inside their pill; round battle buttons with the HUD's icons; an item description panel in the battle Bag.
-- Smoothly scaled type and move tags, rounded checkboxes, the chat window in the Chat background colour, more padding on Gift Shop cards, and the Fancy berry water drops like on PC.
-
-![Mobile Beta – Pokémon Summary moves](screenshots/1.7.5-mobile/04-summary-moves.jpg)
-
-### Mobile settings
-
-**78 options: 63 colours + 15 settings**, and all 13 Better Default presets plus four game-derived presets. The following describes the mobile options inherited from 1.8.0; the PC-only ones (Bag height, Pokédex height, Encounter counter style and its colours, Type chart, Summary item bar) are left out. Battle backdrop, Trainer card header and Stat bars work on phones too. Window border and Window border width are called *(popups)* on phones, because they only show on popups and NPC dialogue there.
-
-Phone-only settings:
-
-- **Summary tabs: open page border:** Tab border accent / Tab border soft / Tab border off.
-- **Summary tabs: other pages:** Other tabs faint / Other tabs solid / Other tabs icons only.
-- **Battle move buttons:** Moves bright / Moves deeper / Moves dark.
-
-### Known beta limits
-
-- Revision 12 Mobile Beta: static audits passed; Android and iPhone / iPad runtime testing is still outstanding. Earlier versions were tested on Android. Feedback welcome.
-- The A/B and D-pad graphics have been recoloured; the actual position and input behavior remain controlled by the game.
-- Type and move tags can only be smoothed, not made sharper: the game draws them at their own pixel size on phones.
-
-Feedback and phone screenshots are very welcome.
+Feedback, screenshots and bug reports are welcome through [GitHub Issues](https://github.com/haqzo/better-default/issues).
 
 ## Better Items
 
@@ -130,6 +72,8 @@ Feedback and phone screenshots are very welcome.
 
 - [Better Items on GitHub](https://github.com/haqzo/better-items-)
 - [Better Items forum thread](https://forums.pokemmo.com/index.php?/topic/201627/)
+
+## Previous releases
 
 ## What's new in 1.9.0
 
