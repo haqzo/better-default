@@ -4,7 +4,7 @@
 
 Better Default is a customizable PokeMMO theme that keeps the familiar Default layout while giving the interface a cleaner, more cohesive appearance.
 
-**PC · Mobile (Android / iOS)**
+**PC · Android**
 
 [![Latest release](https://img.shields.io/github/v/release/haqzo/better-default?style=flat-square)](https://github.com/haqzo/better-default/releases) [![Release downloads](https://img.shields.io/github/downloads/haqzo/better-default/total?style=flat-square)](https://github.com/haqzo/better-default/releases) [![Stars](https://img.shields.io/github/stars/haqzo/better-default?style=flat-square)](https://github.com/haqzo/better-default/stargazers)
 
@@ -19,6 +19,13 @@ The PC and Mobile editions retain their respective native layouts while sharing 
 ## Download
 
 Visit the [GitHub Releases page](https://github.com/haqzo/better-default/releases) and select the package for your platform. Check that the release supports your current PokeMMO theme revision.
+
+## Showcases
+
+Explore the separate PC and Android showcases on the PokeMMO forums:
+
+- [PC showcase](https://forums.pokemmo.com/index.php?/topic/201443/)
+- [Android showcase](https://forums.pokemmo.com/index.php?/topic/202386/)
 
 ## Installation
 
