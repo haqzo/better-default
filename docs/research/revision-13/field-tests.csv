@@ -1,0 +1,15 @@
+﻿Order,Platform,Focus,Procedure,Pass condition,Status
+1,PC + Android,Baseline,"Start with stock, then Better Default alone. Record client version, locale, UI scale, theme and log.",Loads twice after restart with no new errors or missing textures.,Pending
+2,PC,Battle isolation,Inspect Test 1 in an isolated profile on stock and Better Default separately. Save first log error. Stop on load failure.,All six host references resolve. Rebuild before broader tests if any fail.,Pending
+3,PC,Battle coverage,"After resolving dependencies, vary five HP panels and all four action backgrounds. Try singles, doubles, boss, Fight and Bag.",No doubled fade. HP and EXP readable. Disable and recover previous backdrop.,Pending
+4,PC,Encounter,"On both hosts change compact and expanded separately. Test Native, Off, tinted silhouette, normal and shiny Shedinja, cycles and reduced motion.",Selection persists after restart. Tracker remains clickable and count stays clear.,Pending
+5,PC,Location,"Compare all styles, lowest and highest opacity and custom border. Move between long and short names with Repel, Lure and Safari status.","Panel grows and shrinks, text is legible, no cutoff or stacked fills.",Pending
+6,PC,Login,"Try both backgrounds and extreme silhouettes at 4:3, 16:9 and ultrawide. Restart and switch palette.","No artwork obstructs form, server selection or error messages.",Pending
+7,PC,Size,"At low resolution and highest usable scale, test minimum and maximum of all four menus and reopen.","All tabs, entries, queue buttons, scrollbars and close controls remain reachable.",Pending
+8,PC,Stack,"On each host enable Encounter, Location, Login and Size in order. Restart. Repeat in reverse if supported. Add Battle only after isolation passes.",All independent controls work. Disabling one restores only its targets.,Pending
+9,PC,Persistence,"Record custom HUD colours, switch presets and themes, restart and disable each extension.",Document which settings persist. Host settings regain control after removal.,Pending
+10,PC + Android,Palette,"On all 17 presets compare chat whispers, tooltip edges, top bar, warning and danger labels against bright and dark scenes.",Labels readable with transparency. Record changes for controls without direct XML uses.,Pending
+11,PC + Android,UI regressions,"Inspect Bag, held item, Summary, Pokédex, PC, GTL search, Gift Shop balance, Mail and matchmaking signup with long text. Leave item mods disabled.",No clipping or offscreen actions. Compare to stock in same locale.,Pending
+12,PC + Android,Localization,Change language and reopen Gift Shop and battle effectiveness panels. Check label-value2 on PC.,Correct localized images and no missing text.,Pending
+13,Android,Touch and scale,"Use native landscape with several density settings. Open chat, team controls, battle moves, Bag, counters, matchmaking and settings.",Touch regions track graphics. No controls hidden by keyboard or screen edges.,Pending
+14,Android,Port gate,"Before any port, trace live mobile widgets and create a separate private mobile test package per feature.",Verify each native target on stock and Better Default before stack tests.,Pending

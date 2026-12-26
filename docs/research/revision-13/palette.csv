@@ -1,0 +1,35 @@
+﻿Platform,Preset,Accent,Window,Panel,Button,Primary,Muted,Input,Text on window,Muted on panel,Text on button
+PC,Better Default 2.0,#7aa2f7,#141824,#1c2232,#2b3750,#f3f1ea,#9ca0b3,#20242e,15.67,6.11,10.53
+PC,Better Default Light,#4b75be,#e8ecf2,#f6f8fc,#d5deeb,#15191D,#353A40,#e0e6ef,14.9,10.79,13.02
+PC,Light Mode,#626262,#e9e9e9,#f8f8f8,#d6d6d6,#242424,#454545,#eeeeee,12.79,9.03,10.68
+PC,Better Default Dark,#7aa2f7,#121418,#1c2028,#2c3442,#F0F0F0,#B0B0B0,#0d1016,16.18,7.53,10.99
+PC,Dark Mode,#c1c1c1,#171717,#242424,#373737,#F0F0F0,#B0B0B0,#101010,15.73,7.16,10.45
+PC,OLED Black,#c1c1c1,#000000,#141414,#343434,#d9dce3,#b2b2b2,#000000,15.3,8.69,9.07
+PC,PokeMMO Gold,#f1bb4f,#171b26,#1f2434,#3e4250,#f3f1ea,#acafbd,#0f1219,15.22,7.07,8.85
+PC,Crimson,#F36E7E,#261a1c,#342325,#504244,#f3f1ea,#c0b1b1,#191112,14.9,7.19,8.43
+PC,Ember,#ff8a4a,#261e1a,#342923,#504742,#f3f1ea,#c0b7b0,#191411,14.48,7.15,8.01
+PC,Emerald,#3fcf8a,#192620,#22342d,#41504a,#f3f1ea,#b3c2ba,#101915,13.87,7.1,7.52
+PC,Arctic,#7dcfff,#172026,#1f2b34,#3e4950,#f3f1ea,#aeb8be,#0f1519,14.62,7.16,8.17
+PC,Amethyst,#a77ff2,#1d1726,#281f34,#463e50,#f3f1ea,#b4abbd,#130f19,15.45,7.11,9.0
+PC,Sakura,#f6a5bc,#261a1e,#342329,#504246,#f3f1ea,#c0b1b4,#191114,14.88,7.18,8.41
+PC,Catppuccin Mocha,#cba6f7,#1e1e2e,#313244,#45475a,#cdd6f4,#afb7d3,#181825,11.34,6.31,6.31
+PC,Tokyo Night,#9ECE6A,#1a1b26,#24283b,#414868,#c0caf5,#afb8de,#16161e,10.59,7.45,5.53
+PC,High Visibility,#A6D0FF,#11151C,#202631,#3b4049,#FFFFFF,#D9DFE9,#0b0e12,18.29,11.34,10.42
+PC,Colour Vision,#7DD6F0,#171a26,#1f2334,#3e4150,#f3f1ea,#acafbd,#0f1119,15.33,7.14,8.95
+Android,Better Default 2.0,#7aa2f7,#141824,#1c2232,#2b3750,#f3f1ea,#9ca0b3,#20242e,15.67,6.11,10.53
+Android,Better Default Light,#4b75be,#e8ecf2,#f6f8fc,#d5deeb,#15191D,#353A40,#e0e6ef,14.9,10.79,13.02
+Android,Light Mode,#626262,#e9e9e9,#f8f8f8,#d6d6d6,#242424,#454545,#eeeeee,12.79,9.03,10.68
+Android,Better Default Dark,#7aa2f7,#121418,#1c2028,#2c3442,#F0F0F0,#B0B0B0,#0d1016,16.18,7.53,10.99
+Android,Dark Mode,#c1c1c1,#171717,#242424,#373737,#F0F0F0,#B0B0B0,#101010,15.73,7.16,10.45
+Android,OLED Black,#c1c1c1,#000000,#141414,#343434,#d9dce3,#b2b2b2,#000000,15.3,8.69,9.07
+Android,PokeMMO Gold,#f1bb4f,#171b26,#1f2434,#3e4250,#f3f1ea,#acafbd,#0f1219,15.22,7.07,8.85
+Android,Crimson,#F36E7E,#261a1c,#342325,#504244,#f3f1ea,#c0b1b1,#191112,14.9,7.19,8.43
+Android,Ember,#ff8a4a,#261e1a,#342923,#504742,#f3f1ea,#c0b7b0,#191411,14.48,7.15,8.01
+Android,Emerald,#3fcf8a,#192620,#22342d,#41504a,#f3f1ea,#b3c2ba,#101915,13.87,7.1,7.52
+Android,Arctic,#7dcfff,#172026,#1f2b34,#3e4950,#f3f1ea,#aeb8be,#0f1519,14.62,7.16,8.17
+Android,Amethyst,#a77ff2,#1d1726,#281f34,#463e50,#f3f1ea,#b4abbd,#130f19,15.45,7.11,9.0
+Android,Sakura,#f6a5bc,#261a1e,#342329,#504246,#f3f1ea,#c0b1b4,#191114,14.88,7.18,8.41
+Android,Catppuccin Mocha,#cba6f7,#1e1e2e,#313244,#45475a,#cdd6f4,#afb7d3,#181825,11.34,6.31,6.31
+Android,Tokyo Night,#9ECE6A,#1a1b26,#24283b,#414868,#c0caf5,#afb8de,#16161e,10.59,7.45,5.53
+Android,High Visibility,#A6D0FF,#11151C,#202631,#3b4049,#FFFFFF,#D9DFE9,#0b0e12,18.29,11.34,10.42
+Android,Colour Vision,#7DD6F0,#171a26,#1f2334,#3e4150,#f3f1ea,#acafbd,#0f1119,15.33,7.14,8.95

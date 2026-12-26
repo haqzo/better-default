@@ -61,6 +61,10 @@ Revision 13 brings updated menus, battle indicators, Bag, Pokémon Summary, PC S
 - [Encounter Counter Artwork](https://github.com/haqzo/Haqzos-Theme-Extension) adds custom icons and animated artwork on PC.
 - [Better Items](https://github.com/haqzo/better-items-) changes item icons independently of the theme. [Forum thread](https://forums.pokemmo.com/index.php?/topic/201627/)
 
+## Theme research
+
+[Explore the Revision 13 atlas](docs/research/revision-13/) for PC and Android settings, palettes, widget changes and extension compatibility notes.
+
 ## Credits
 
 - **Better Water Levels (Fancy)** by Pancho412 — included and recoloured to match the theme. The layout is unchanged.

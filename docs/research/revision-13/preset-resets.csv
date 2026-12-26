@@ -1,0 +1,172 @@
+﻿Platform,ID,Label,Default,Distinct preset values,Presets equal to default,Behaviour
+PC,bd-opt-backdrop,Battle backdrop style,r19.battle.fade.matched,1,17,fixed at default
+PC,bd-opt-bubble-opacity,Overworld chat bubble opacity,Near opaque (95%),1,17,fixed at default
+PC,bd-opt-enc,Encounter tracker style,Plain panel,1,17,fixed at default
+PC,bd-opt-pockets,Selected tab style,Soft accent fill,2,7,varies
+PC,bd-opt-sel,Selected control highlight strength,Highlight normal,2,16,varies
+PC,bd-opt-statbars,Pokédex stat colours,Stat colours,1,17,fixed at default
+PC,bd-opt-topbar-opacity,Location HUD opacity,HUD 85%,1,17,fixed at default
+PC,bd-opt-typechart,Type chart display,Show when hovering your name,1,17,fixed at default
+PC,bd-opt-wbs,Window border style,Faint border,1,17,fixed at default
+PC,bd-r19-hud-opacity,TRANSPARENCY / General HUD opacity,HUD 90%,1,17,fixed at default
+PC,bd-r30-opacity-battle,ADVANCED SETTINGS — INDIVIDUAL OPACITY / Battle backdrop opacity,HUD 90%,1,17,fixed at default
+PC,bd-r30-opacity-battle-panel,Battle controls panel opacity,HUD 95%,1,17,fixed at default
+PC,bd-r30-opacity-chat,Expanded chat opacity,HUD 90%,1,17,fixed at default
+PC,bd-r30-opacity-confirm,Confirmation dialog opacity,HUD 95%,1,17,fixed at default
+PC,bd-r30-opacity-dialog,NPC dialogue opacity,HUD 100%,1,17,fixed at default
+PC,bd-r30-opacity-esc,Escape menu opacity,HUD 95%,1,17,fixed at default
+PC,bd-r30-opacity-party,Party panel opacity,HUD 90%,1,17,fixed at default
+PC,bd-r30-opacity-popup,HUD pop-outs and menus opacity,HUD 90%,1,17,fixed at default
+PC,bd-r30-opacity-shiny,Shiny caught panel opacity,HUD 90%,1,17,fixed at default
+PC,bd-r30-opacity-tooltip,Tooltips opacity,HUD 95%,1,17,fixed at default
+PC,bd-r9p-accent,MAIN COLOURS / Primary accent,#7aa2f7,15,2,varies
+PC,bd16-hp-boss,Boss HP housing,bd8.hp.boss,1,17,fixed at default
+PC,bd16-hp-enemy,BATTLE & PROGRESS / Enemy HP housing,bd8.hp.enemy,1,17,fixed at default
+PC,bd16-hp-float,Floating HP housing,bd8.hp.float,1,17,fixed at default
+PC,bd16-hp-self,Player HP / EXP housing,bd8.hp.self,1,17,fixed at default
+PC,bd16-hp-self-slim,Compact HP housing,bd8.hp.self-slim,1,17,fixed at default
+PC,bd19-primary-button,Primary button colour,#3a4666,16,1,varies
+PC,bd191-button-opacity,Button opacity,Buttons 95%,1,17,fixed at default
+PC,bd191-card-style,Trainer Card style,Trainer - Rounded gallery,1,17,fixed at default
+PC,bd191-enc-opacity,Encounter counter background opacity,Counter fill 90%,1,17,fixed at default
+PC,bd191-window-opacity,Window opacity,Windows 95%,1,17,fixed at default
+PC,bd20-location-style,HUD & WINDOWS / Location HUD style,Location - Faded,1,17,fixed at default
+PC,bd28-location-border,ADVANCED SETTINGS — DETAIL COLOURS / Location HUD border colour,#00000000,1,17,fixed at default
+PC,bd29-move-texture,Move card pattern,Move texture - Dots,1,17,fixed at default
+PC,bd29-tooltip-border,Tooltip outline colour,#00000000,1,17,fixed at default
+PC,bd3-icon-ink,Navigation and HUD icons,#f3f1ea,8,9,varies
+PC,bd35-frost,Diffused glass material (transparent = off),#E68091B0,6,1,varies
+PC,bd39-button-satin,Button satin highlight,#55FFFFFF,2,15,varies
+PC,bd45-raised,Raised internal surface,#282e40,17,1,varies
+PC,bd45-recessed,Recessed internal surface,#121621,17,1,varies
+PC,bd5-sheen,Satin sheen (transparent = off),#04FFFFFF,1,17,fixed at default
+PC,bd6-buff-style,Boost & timer style,bd6.buff.follow,1,17,fixed at default
+PC,bd9m-exp-colours,EXP bar colours,BD9m EXP Default,3,1,varies
+PC,bd9m-hp-colours,HP bar colours,BD9m HP Default,3,1,varies
+PC,hud.color.chatWhisper,Adv. Whisper message text color,#D7A6F0,2,15,varies
+PC,hud.color.friend,Overworld friend name colour,#58FF64,3,14,varies
+PC,hud.color.guild,Overworld team name colour,#00FFFF,3,14,varies
+PC,mn-bad,Negative status indicator colour,#FFD1D6,2,15,varies
+PC,mn-bagwin,Bag background colour,#262b36,17,1,varies
+PC,mn-battle,Battle panels and HP backgrounds,#2c313d,17,1,varies
+PC,mn-battle-text,Battle narration text colour,#ffffff,5,11,varies
+PC,mn-border,Control border colour,#00000000,1,17,fixed at default
+PC,mn-bubble,General tooltip and chat bubble background colour,#2b303c,17,1,varies
+PC,mn-bubble-text,Tooltip and chat bubble text colour,#f3f1ea,8,9,varies
+PC,mn-button,Button colour,#2b3750,17,1,varies
+PC,mn-card,Trainer Card colour,#262b36,17,1,varies
+PC,mn-card-outline,ADVANCED SETTINGS — COMPONENT COLOURS / Trainer Card outline colour,#00000000,1,17,fixed at default
+PC,mn-chat,Chat background colour,#262b36,17,1,varies
+PC,mn-close,Close button colour,#f25c54,5,12,varies
+PC,mn-dex-alpha,Pokédex Alpha indicator colour,#e8584e,4,13,varies
+PC,mn-dex-caught,Pokédex caught indicator colour,#79A8FF,4,1,varies
+PC,mn-dex-costume,Pokédex costume indicator colour,#ff9e64,3,14,varies
+PC,mn-dex-ot,Pokédex original trainer indicator colour,#5ccb6b,4,13,varies
+PC,mn-dex-shiny,Pokédex shiny indicator colour,#f2c14e,5,12,varies
+PC,mn-eff-immune,No effect move indicator colour,#454b60,5,11,varies
+PC,mn-eff-nve,Not very effective move indicator colour,#be443c,6,11,varies
+PC,mn-eff-se,Super effective move indicator colour,#367c39,6,11,varies
+PC,mn-eff-text,Move effectiveness label text colour,#f3f1ea,6,10,varies
+PC,mn-enc,Tracker background colour,#1c2232,17,1,varies
+PC,mn-enc-accent,Encounter counter accent colour,#7aa2f7,15,2,varies
+PC,mn-enc-menu,Encounter counter menu background colour,#1c2232,17,1,varies
+PC,mn-exp,EXP bar & ability colour,#79a8ff,5,12,varies
+PC,mn-good,Positive status and Safari icon colour,#A6F0B9,2,15,varies
+PC,mn-happy,Happiness progress bar colour,#b18cf0,4,13,varies
+PC,mn-hp-high,Healthy HP colour,#5ccb6b,5,12,varies
+PC,mn-hp-low,Critical HP colour,#e8584e,5,12,varies
+PC,mn-hp-mid,Low HP colour,#f0c440,5,12,varies
+PC,mn-hud-panel,HUD background colour,#141824,17,1,varies
+PC,mn-hud-surface,HUD tile background colour,#1c2232,17,1,varies
+PC,mn-hud-text,HUD text colour,#f3f1ea,8,9,varies
+PC,mn-input,Text field background,#20242e,17,1,varies
+PC,mn-link,Link text colour,#9bb9f9,16,2,varies
+PC,mn-login,Login background colour,#151826,16,2,varies
+PC,mn-muted,Secondary text colour,#9ca0b3,15,1,varies
+PC,mn-popup,Context menu and popup background colour,#2b303c,17,1,varies
+PC,mn-scroll,Scrollbar colour,#5c6073,13,3,varies
+PC,mn-sumbox,Panel background,#1c2232,17,1,varies
+PC,mn-sumwin,Pokémon summary colour,#141824,17,1,varies
+PC,mn-text,Primary text colour,#f3f1ea,8,9,varies
+PC,mn-water,Berry watering progress bar colour,#4aa8ff,4,13,varies
+PC,mn-winborder,Window border colour,#00000000,1,17,fixed at default
+PC,mn-window,Window background,#141824,17,1,varies
+PC,r6-accent2,Secondary accent,#a2a3a5,14,3,varies
+PC,r6-exp-segments,EXP segments (0 = smooth),r6.segment.20,1,17,fixed at default
+PC,r6-header-ink,Accent title text colour,#15191d,2,15,varies
+PC,r6-header-visible,APPEARANCE & STYLE / Title bar appearance,R6 Header Accent,1,17,fixed at default
+PC,r6-hp-segments,HP segments (0 = smooth),r6.segment.20,1,17,fixed at default
+PC,ui.color.statBoostFill,Positive battle stat change colour,#4E925E,2,15,varies
+PC,ui.color.statDropFill,Negative battle stat change colour,#B35C52,2,15,varies
+PC,ui.color.tierPremium,Adv. Location HUD premium lure and status color,#E57BEA,2,15,varies
+Android,bd-opt-backdrop,BATTLE & PROGRESS / Battle backdrop style,No backdrop,1,17,fixed at default
+Android,bd-opt-bubble-opacity,Chat preview opacity,Near opaque (95%),1,17,fixed at default
+Android,bd-opt-login,APPEARANCE & STYLE / Login screen,Better Default backdrop,1,17,fixed at default
+Android,bd-opt-pockets,Bag pockets,"Underline, faint buttons",1,17,fixed at default
+Android,bd-opt-sel,Selected highlight,Highlight normal,1,17,fixed at default
+Android,bd-opt-statbars,Pokédex stat colours,Stat colours,1,17,fixed at default
+Android,bd-opt-topbar-opacity,TRANSPARENCY / Location HUD opacity,Original (62%),1,17,fixed at default
+Android,bd-opt-wbs,Window border style,No window border,1,17,fixed at default
+Android,bdm-opt-moves,Battle move buttons,Moves bright,1,17,fixed at default
+Android,hud.color.chatWhisper,HUD whisper text,#D7A6F0,2,15,varies
+Android,hud.color.friend,HUD friend name,#58FF64,3,14,varies
+Android,hud.color.guild,HUD team name,#00FFFF,3,14,varies
+Android,main-color,MAIN COLOURS / Primary accent,#7aa2f7,15,2,varies
+Android,mn-bad,Bad values (red text),#FFD1D6,2,15,varies
+Android,mn-badge,Notification badge,#7aa2f7,15,2,varies
+Android,mn-baghead,Bag header,#1c2232,17,1,varies
+Android,mn-bagwin,Bag window,#262b36,17,1,varies
+Android,mn-bar-track,Bar tracks (empty part),#000000,4,13,varies
+Android,mn-battle,Battle plates & buttons,#2c313d,17,1,varies
+Android,mn-battle-text,Battle messages text,#ffffff,5,11,varies
+Android,mn-border,Borders,#00000000,1,17,fixed at default
+Android,mn-bubble,Tooltips & speech bubbles,#2b303c,17,1,varies
+Android,mn-bubble-text,Tooltip & bubble text,#f3f1ea,8,9,varies
+Android,mn-button,Button colour,#2b3750,17,1,varies
+Android,mn-card,Trainer card,#262b36,17,1,varies
+Android,mn-chat,Chat background,#262b36,17,1,varies
+Android,mn-close,Close button (X),#f25c54,5,12,varies
+Android,mn-dex-alpha,Pokedex: alpha,#e8584e,4,13,varies
+Android,mn-dex-caught,Pokedex: caught,#79A8FF,4,1,varies
+Android,mn-dex-costume,Pokedex: costume,#ff9e64,3,14,varies
+Android,mn-dex-ot,Pokedex: caught OT,#5ccb6b,4,13,varies
+Android,mn-dex-shiny,Pokedex: shiny,#f2c14e,5,12,varies
+Android,mn-eff-immune,No effect,#454b60,5,11,varies
+Android,mn-eff-nve,Not very effective,#be443c,6,11,varies
+Android,mn-eff-se,Super effective,#367c39,6,11,varies
+Android,mn-eff-text,Effectiveness text,#f3f1ea,6,10,varies
+Android,mn-exp,EXP bar,#79a8ff,5,12,varies
+Android,mn-good,ADVANCED SETTINGS — COMPONENT COLOURS / Good values (green text),#A6F0B9,2,15,varies
+Android,mn-happy,Happiness bar,#b18cf0,4,13,varies
+Android,mn-hp-high,HP bar - healthy,#5ccb6b,5,12,varies
+Android,mn-hp-low,HP bar - critical,#e8584e,5,12,varies
+Android,mn-hp-mid,HP bar - hurt,#f0c440,5,12,varies
+Android,mn-hud-accent,HUD highlight,#7aa2f7,15,2,varies
+Android,mn-hud-panel,HUD panels,#141824,17,1,varies
+Android,mn-hud-surface,HUD tiles & slots,#1c2232,17,1,varies
+Android,mn-hud-text,HUD text,#f3f1ea,8,9,varies
+Android,mn-input,Text field background,#20242e,17,1,varies
+Android,mn-link,Links,#9bb9f9,16,2,varies
+Android,mn-login,Login screen background,#151826,16,2,varies
+Android,mn-logo,Trainer card logo,#7aa2f7,15,2,varies
+Android,mn-muted,Secondary text colour,#9ca0b3,15,1,varies
+Android,mn-popup,Menus & popups,#2b303c,17,1,varies
+Android,mn-scroll,Scrollbars,#5c6073,13,3,varies
+Android,mn-sparkle,Login sparkles,#c3d5fb,15,1,varies
+Android,mn-strip,Panel backdrops,#262b36,17,1,varies
+Android,mn-sumbox,Panel background,#1c2232,17,1,varies
+Android,mn-sumhead,Pokemon Summary header,#1c2232,17,1,varies
+Android,mn-sumwin,Pokemon Summary window,#141824,17,1,varies
+Android,mn-tab,Selection highlight,#f3f1ea,8,9,varies
+Android,mn-tabbar,Tab bar,#0b0c13,14,3,varies
+Android,mn-tabpill,Selected tab,#303541,17,1,varies
+Android,mn-text,Primary text colour,#f3f1ea,8,9,varies
+Android,mn-title,Titles & trainer name,#f3f1ea,8,9,varies
+Android,mn-topbar,Top bar backdrop,#7aa2f7,15,2,varies
+Android,mn-water,Berry water,#4aa8ff,4,13,varies
+Android,mn-winborder,ADVANCED SETTINGS — DETAIL COLOURS / Window border colour,#00000000,1,17,fixed at default
+Android,mn-window,Window background,#141824,17,1,varies
+Android,sub-color,Text field focus & cursor,#7aa2f7,15,2,varies
+Android,ui.color.statBoostFill,Battle stat boost background,#4E925E,2,15,varies
+Android,ui.color.statDropFill,Battle stat drop background,#B35C52,2,15,varies
+Android,ui.color.tierPremium,Premium highlight,#E57BEA,2,15,varies
