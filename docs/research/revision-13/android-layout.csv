@@ -1,0 +1,19 @@
+﻿Widget,Key,Final direct value,Stock final direct value,Source,Line,Stock source,Stock line
+battle-ability,border,"border 4,12,4,12","border 0,0,0,17",themes/better-default-mobile/ui/android-battle.xml,88,android/ui/android-battle.xml,88
+battle-ability,maxHeight,int 76,int 68,themes/better-default-mobile/ui/android-battle.xml,92,android/ui/android-battle.xml,92
+battle-ability,minHeight,int 76,int 68,themes/better-default-mobile/ui/android-battle.xml,91,android/ui/android-battle.xml,91
+battle-ability-enemy,border,"border 4,12,4,12","border 0,17,0,0",themes/better-default-mobile/ui/android-battle.xml,108,android/ui/android-battle.xml,108
+battle-ability-enemy,maxHeight,int 76,,themes/better-default-mobile/ui/android-battle.xml,112,,
+battle-ability-enemy,minHeight,int 76,,themes/better-default-mobile/ui/android-battle.xml,112,,
+battle-ability/column/detail,border,border 0,"border 0,43,0,0",themes/better-default-mobile/ui/android-battle.xml,101,android/ui/android-battle.xml,101
+battle-gui-self/health-label,border,"border 0,0,0,0",,themes/better-default-mobile/ui/android-battle.xml,596,,
+battle-gui-self/health-label,textAlignment,enum CENTER,,themes/better-default-mobile/ui/android-battle.xml,596,,
+gameshop-item-addon/dialoglayout/button,minHeight,int 44,,themes/better-default-mobile/ui/android-shop.xml,302,,
+hud-encounter-card-head,border,"border 3,6,3,6","border 7,6,7,6",themes/better-default-mobile/hud/parts/encounter.xml,15,android/hud/parts/encounter.xml,15
+inventory-button,border,"border 0,6,0,6","border 0,0,0,0",themes/better-default-mobile/ui/android-inventory.xml,200,android/ui/android-inventory.xml,201
+inventory-item-info,border,"border 6,10,8,10",,themes/better-default-mobile/ui/android-inventory.xml,175,,
+inventory-tabbedframe,border,"border 0,0,0,0","border 10,0,0,0",themes/better-default/ui/inventory.xml,19,default/ui/inventory.xml,20
+inventory-tabbedframe,titleAreaBottom,int 70,int 75,themes/better-default/ui/inventory.xml,9,default/ui/inventory.xml,9
+inventory-tabbedframe,titleAreaTop,int 40,int 33,themes/better-default/ui/inventory.xml,6,default/ui/inventory.xml,6
+inventory-tabbedframe/dialoglayout/tabbedpane/tabbox,border,"border 0,0,9,0","border 0,0,15,0",themes/better-default/ui/inventory.xml,44,default/ui/inventory.xml,45
+trainercard/dialoglayout/trainer-name,border,"border 0,12,0,0",,themes/better-default/main-widgets.xml,1193,,

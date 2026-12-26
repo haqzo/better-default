@@ -1,0 +1,9 @@
+﻿Host,Action,HP tuples,All selected refs found,Unresolved selections,Default action
+Stock PC,ubh.clear.action,243,32,211,False
+Stock PC,ubh.action.half,243,0,243,False
+Stock PC,ubh.original.action,243,0,243,True
+Stock PC,ubh.fade.action,243,32,211,False
+PC,ubh.clear.action,243,32,211,False
+PC,ubh.action.half,243,32,211,False
+PC,ubh.original.action,243,32,211,True
+PC,ubh.fade.action,243,32,211,False

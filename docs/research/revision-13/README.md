@@ -1,6 +1,6 @@
 # Better Default 2.0.0 · Revision 13 research
 
-[Download the offline atlas and 28 data tables](https://raw.githubusercontent.com/haqzo/better-default/main/docs/research/revision-13/BD-R13-Research.zip) · [Test checklist](field-tests.csv) · [Palette comparison](palette.csv) · [Preset behaviour](preset-resets.csv)
+[Download the offline atlas and 34 data tables](https://raw.githubusercontent.com/haqzo/better-default/main/docs/research/revision-13/BD-R13-Research.zip) · [Test checklist](field-tests.csv) · [Palette comparison](palette.csv) · [Preset behaviour](preset-resets.csv)
 
 Extract the ZIP and open **BD-R13-Atlas.html** in a browser. The search runs locally. The archive includes the audit script, template, CSV files and reproduction notes. It contains no installable mods.
 
@@ -29,8 +29,26 @@ A path counts as modified if its XML subtree changes, including changes to child
 
 The scan checked all 31 nonempty combinations against stock and Better Default on both platforms. No extensions directly wrote the same widget parameter. The 16 combinations containing Battle HUD on each PC host inherit its dependency risk. All five manifests target PC. Android rows are for port research only.
 
+## Follow-up checks
+
+### Battle HUD
+
+Only 64 of 972 setting combinations on stock PC and 128 of 972 on Better Default PC have complete selected image alias chains. The default configuration has unresolved names on both. The client may resolve every alias at startup, so these counts cannot establish a working configuration.
+
+The five stock HP regions and the stock action background are pixel-identical in the two hosts. They are candidates for an explicit Stock style. Restoring a player's current skin requires returning control to the active theme.
+
+[Trace the choices](battle-choices.csv) · [Configuration counts](battle-combinations.csv) · [Compare RGBA regions](battle-image-regions.csv)
+
+### Android layout
+
+Of 520 parameters supplied by an earlier declaration of a redeclared widget, 51 differ from the stock parameter map. Inheritance needs client confirmation. Comparing only the last direct declarations found [18 changes across selected layout keys](android-layout.csv). Check the 76-unit battle ability panels, 44-unit minimum Gift Shop add-on button height and tighter encounter header on a device. Shared Bag title offsets are overridden by the mobile frame.
+
+### Preset switching
+
+The archive compares all 544 ordered pairs of distinct presets across the two platforms. Switching from Better Default 2.0 to Better Default Light changes 59 visible assignments on PC and 60 on Android. Switching from Better Default Dark to Dark Mode changes 21 and 25 respectively. Set custom Location HUD opacity and battle backdrop values first, then check them after each switch and restart. The XML alone cannot establish persistence.
+
 ## Scope
 
 This snapshot compares the [released themes](https://github.com/haqzo/better-default/releases/tag/v2.0.0), released Encounter Counter and four Revision 13 Test 1 builds with the Christmas stock archive. The History table compares original and migrated extension files. The audit checks package contents and literal XML references. Client rendering, inherited styles, simultaneous activation and settings persistence need in-game verification.
 
-Archive SHA-256 `b2dd253f717239c175bc95d61c82345101677e5bbff763d13d6fe30c6be6dcc6`
+Archive SHA-256 `f97be65c8632d21c983df20762c31b31196ae124e58b20fee83d6072c8b3b53e`

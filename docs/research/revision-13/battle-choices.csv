@@ -1,0 +1,39 @@
+﻿Host,Setting,Choice,Default choice,Image,Alias path,Non-image targets,Common fallback candidate,Candidate present
+Stock PC,ubh-enemy,Original theme skin,True,ubh.original.enemy,ubh.original.enemy → bd16-hp-enemy,bd16-hp-enemy,battle-ui-enemy,True
+Stock PC,ubh-enemy,Transparent background,False,ubh.clear.enemy,ubh.clear.enemy,,,
+Stock PC,ubh-enemy,Graphite fade,False,ubh.fade.enemy,ubh.fade.enemy,,,
+Stock PC,ubh-float,Original theme skin,True,ubh.original.float,ubh.original.float → bd16-hp-float,bd16-hp-float,battle-ui-float,True
+Stock PC,ubh-float,Transparent background,False,ubh.clear.float,ubh.clear.float,,,
+Stock PC,ubh-float,Graphite fade,False,ubh.fade.float,ubh.fade.float,,,
+Stock PC,ubh-self,Original theme skin,True,ubh.original.self,ubh.original.self → bd16-hp-self,bd16-hp-self,battle-ui-self,True
+Stock PC,ubh-self,Transparent background,False,ubh.clear.self,ubh.clear.self,,,
+Stock PC,ubh-self,Graphite fade,False,ubh.fade.self,ubh.fade.self,,,
+Stock PC,ubh-self-slim,Original theme skin,True,ubh.original.self-slim,ubh.original.self-slim → bd16-hp-self-slim,bd16-hp-self-slim,battle-ui-self-slim,True
+Stock PC,ubh-self-slim,Transparent background,False,ubh.clear.self-slim,ubh.clear.self-slim,,,
+Stock PC,ubh-self-slim,Graphite fade,False,ubh.fade.self-slim,ubh.fade.self-slim,,,
+Stock PC,ubh-boss,Original theme skin,True,ubh.original.boss,ubh.original.boss → bd16-hp-boss,bd16-hp-boss,battle-ui-boss,True
+Stock PC,ubh-boss,Transparent background,False,ubh.clear.boss,ubh.clear.boss,,,
+Stock PC,ubh-boss,Graphite fade,False,ubh.fade.boss,ubh.fade.boss,,,
+Stock PC,ubh-action,Transparent,False,ubh.clear.action,ubh.clear.action,,,
+Stock PC,ubh-action,Stock band at 50%,False,ubh.action.half,ubh.action.half → ubh.original.action → r19.battle.fade.matched,r19.battle.fade.matched,label1.background,True
+Stock PC,ubh-action,Better Default fade,True,ubh.original.action,ubh.original.action → r19.battle.fade.matched,r19.battle.fade.matched,label1.background,True
+Stock PC,ubh-action,Graphite fade,False,ubh.fade.action,ubh.fade.action,,,
+PC,ubh-enemy,Original theme skin,True,ubh.original.enemy,ubh.original.enemy → bd16-hp-enemy,bd16-hp-enemy,battle-ui-enemy,True
+PC,ubh-enemy,Transparent background,False,ubh.clear.enemy,ubh.clear.enemy,,,
+PC,ubh-enemy,Graphite fade,False,ubh.fade.enemy,ubh.fade.enemy,,,
+PC,ubh-float,Original theme skin,True,ubh.original.float,ubh.original.float → bd16-hp-float,bd16-hp-float,battle-ui-float,True
+PC,ubh-float,Transparent background,False,ubh.clear.float,ubh.clear.float,,,
+PC,ubh-float,Graphite fade,False,ubh.fade.float,ubh.fade.float,,,
+PC,ubh-self,Original theme skin,True,ubh.original.self,ubh.original.self → bd16-hp-self,bd16-hp-self,battle-ui-self,True
+PC,ubh-self,Transparent background,False,ubh.clear.self,ubh.clear.self,,,
+PC,ubh-self,Graphite fade,False,ubh.fade.self,ubh.fade.self,,,
+PC,ubh-self-slim,Original theme skin,True,ubh.original.self-slim,ubh.original.self-slim → bd16-hp-self-slim,bd16-hp-self-slim,battle-ui-self-slim,True
+PC,ubh-self-slim,Transparent background,False,ubh.clear.self-slim,ubh.clear.self-slim,,,
+PC,ubh-self-slim,Graphite fade,False,ubh.fade.self-slim,ubh.fade.self-slim,,,
+PC,ubh-boss,Original theme skin,True,ubh.original.boss,ubh.original.boss → bd16-hp-boss,bd16-hp-boss,battle-ui-boss,True
+PC,ubh-boss,Transparent background,False,ubh.clear.boss,ubh.clear.boss,,,
+PC,ubh-boss,Graphite fade,False,ubh.fade.boss,ubh.fade.boss,,,
+PC,ubh-action,Transparent,False,ubh.clear.action,ubh.clear.action,,,
+PC,ubh-action,Stock band at 50%,False,ubh.action.half,ubh.action.half → ubh.original.action → r19.battle.fade.matched → r19.battle.fade.matched.r30master → chat36.battle.fade,,label1.background,True
+PC,ubh-action,Better Default fade,True,ubh.original.action,ubh.original.action → r19.battle.fade.matched → r19.battle.fade.matched.r30master → chat36.battle.fade,,label1.background,True
+PC,ubh-action,Graphite fade,False,ubh.fade.action,ubh.fade.action,,,
